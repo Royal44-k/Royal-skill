@@ -1,0 +1,9 @@
+# Preserve archived source bytes and SHA-256 hashes across platforms.
+skills/** -text
+plugins/** -text
+# Normalize collection documentation.
+/README.md text eol=lf
+/SOURCES.md text eol=lf
+/THIRD_PARTY_NOTICES.md text eol=lf
+/catalog/** text eol=lf
+/docs/** text eol=lf

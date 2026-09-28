@@ -1,0 +1,4 @@
+interface:
+  display_name: "宠物物联网产品专家"
+  short_description: "从市场研究、产品蓝图到智能照护交互、品牌设计与可验证交付的宠物领域工作流"
+  default_prompt: "使用 $pet-iot-product-expert，基于我的项目阶段和证据，制定可落地的宠物智能照护产品方案，并明确硬件能力、动物安全、体验与验收边界。"

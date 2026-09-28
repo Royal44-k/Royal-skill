@@ -1,0 +1,3 @@
+id,region,sku_model,subject,intended_use,supply_radio_materials,source_url,requirement_version,requirement_type,applicability_status,scope_reason,clause_to_verify,test_or_evidence,owner,last_checked,open_risk,release_gate
+EXAMPLE-001,中国大陆,示例喂食器,整机及电源,宠物干粮分配,待填写,https://std.samr.gov.cn/gb/search/gbDetailed?id=1E5A13A77FA1BC8DE06397BE0A0A87E8,GB/T4706.1-2024,候选推荐性标准,待专业确认,需结合产品分类与专用要求判定,待核正文,尚无检测报告,待指定,2026-09-17,不能依据本行宣称合规,未放行
+EXAMPLE-002,中国大陆,示例摄像头,家庭视频与成员权限,远程照护,含家庭影像和账户信息,https://app.www.gov.cn/govdata/gov/202409/30/520076/article.html,网络数据安全管理条例,法规筛查,待专业确认,需按实际处理活动建立数据清单,待完成数据流与法律基础评估,无真实生产数据处理评估,待指定,2026-09-17,不得收集超范围家庭视频,未放行

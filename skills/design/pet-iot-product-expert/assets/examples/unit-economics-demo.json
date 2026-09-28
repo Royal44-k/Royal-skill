@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scenario": "ILLUSTRATIVE ONLY - PetLink bundle first-order model",
+  "currency": "CNY",
+  "expected_net_revenue_per_order": 760,
+  "costs_per_order": {
+    "hardware_packaging": 360,
+    "fulfillment": 30,
+    "payment": 8,
+    "channel": 60,
+    "returns_handling": 12,
+    "warranty_reserve": 25,
+    "support": 15,
+    "cloud_reserve": 40
+  },
+  "cac_per_order": 90,
+  "fixed_launch_cost": 120000
+}

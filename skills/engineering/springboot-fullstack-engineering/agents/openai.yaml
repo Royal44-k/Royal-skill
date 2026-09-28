@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spring Boot 全栈工程"
+  short_description: "从需求到运维，贯通 Spring Boot、前端、数据库与 AI 安全交付"
+  default_prompt: "使用 $springboot-fullstack-engineering 分析当前项目，按本次任务范围给出或实现可验证的全栈方案，并明确证据与未验证事项。"
+policy:
+  allow_implicit_invocation: true
