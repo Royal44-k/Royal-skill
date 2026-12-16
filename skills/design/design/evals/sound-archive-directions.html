@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地方声音档案馆 · 视觉评审样张</title>
+  <style>
+    :root { color-scheme: light; --paper:#f5f2e9; --ink:#242d28; --muted:#546259; --lake:#224d4d; --accent:#963b27; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:1rem/1.5 system-ui,"Microsoft YaHei",sans-serif; }
+    [hidden] { display:none !important; }
+    button { font:inherit; color:inherit; cursor:pointer; }
+    button:focus-visible { outline:3px solid #ca521e; outline-offset:3px; z-index:5; }
+    .layout { max-width:1420px; margin:auto; padding:0 clamp(16px,5vw,82px) 25px; }
+    .review { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:5px 16px; padding:14px 0; border-bottom:1px solid #989e90; }
+    .review p { margin:0; font-size:.8rem; color:var(--muted); }
+    nav { display:flex; }
+    nav button { background:transparent; border:1px solid #939b90; min-height:40px; padding:.35rem 1rem; }
+    nav button+button { border-left:0; }
+    nav button[aria-pressed=true] { background:var(--ink); color:white; }
+    h1 { font-family:"Songti SC","SimSun",serif; font-size:clamp(2rem,4.2vw,4.4rem); line-height:1.15; font-weight:600; letter-spacing:.025em; margin:clamp(22px,3vw,44px) 0; }
+    .spread { display:grid; grid-template-columns:minmax(0,2.4fr) minmax(205px,.9fr); }
+    .map { position:relative; isolation:isolate; min-height:370px; aspect-ratio:1.65; overflow:hidden; background:#e2d9bf; border:1px solid #42544c; }
+    canvas { position:absolute; inset:0; width:100%; height:100%; }
+    .pin { position:absolute; transform:translate(-50%,-100%); background:var(--paper); border:1px solid #526256; padding:5px 9px; font-size:.9rem; line-height:1.35; text-align:left; box-shadow:2px 3px 0 #24423d44; }
+    .pin::after { content:""; position:absolute; height:12px; border-left:2px solid currentColor; top:100%; left:50%; }
+    .pin[aria-pressed=true] { background:#173d3e; color:white; border-color:#173d3e; }
+    .pin span { display:block; font:500 .74rem/1.25 Consolas,monospace; }
+    .detail { background:#e6eadc; padding:clamp(18px,2.5vw,45px); display:flex; flex-direction:column; justify-content:center; border:1px solid #778071; border-left:0; }
+    .field { font-size:.8rem; color:var(--muted); margin:0; }
+    .detail h2 { font:600 clamp(1.7rem,3vw,3rem)/1.3 "SimSun",serif; margin:12px 0; }
+    .detail p:last-child { margin:1.1rem 0 0; }
+    .time { font:500 1rem/1.3 Consolas,monospace; color:var(--accent); }
+    .index { border-top:3px solid var(--ink); }
+    .row, .columns { display:grid; align-items:center; grid-template-columns:minmax(0,1.35fr) minmax(80px,.65fr) minmax(70px,.8fr) 4rem; gap:18px; text-align:left; }
+    .columns { color:var(--muted); padding:12px 16px; font-size:.8rem; border-bottom:1px solid #afb3a5; }
+    .row { width:100%; border:0; border-bottom:1px solid #afb3a5; background:transparent; padding:clamp(15px,2vw,27px) 16px; }
+    .row[aria-pressed=true] { box-shadow:inset 4px 0 var(--accent); background:#e6e8df; }
+    .row strong { font:600 clamp(1.45rem,2.9vw,2.8rem)/1.3 "SimSun",serif; }
+    .scale { height:6px; background:#d3d5ca; display:block; }
+    .scale i { display:block; height:100%; background:#54766d; }
+    .row[aria-pressed=true] .scale i { background:var(--accent); }
+    .duration { font-family:Consolas,monospace; text-align:right; }
+    .annotation { display:flex; gap:10px 24px; align-items:baseline; flex-wrap:wrap; padding:18px 16px; }
+    .annotation h2 { margin:0; font-size:1.1rem; }
+    .annotation p { margin:0; }
+    .listening { margin-top:1rem; padding:16px 0; border-top:1px solid #989e90; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:9px 18px; }
+    .listening h2 { font-size:1.04rem; margin:0; }
+    .listening p { margin:0; color:var(--muted); font-size:.87rem; overflow-wrap:anywhere; }
+    .listening button { min-height:44px; padding:8px 14px; border:1px solid var(--ink); background:var(--ink); color:#fff; }
+    .listening audio { grid-column:1/-1; width:100%; min-width:0; max-width:32rem; }
+    @media (max-width:760px) {
+      .spread { grid-template-columns:1fr; }
+      .map { min-height:0; aspect-ratio:1.36; }
+      .detail { border:1px solid #778071; border-top:0; }
+      .detail h2 { margin:5px 0; }
+      .detail p:last-child { margin:.5rem 0 0; }
+      .row,.columns { grid-template-columns:minmax(0,1.3fr) minmax(3.2rem,.7fr) minmax(2.4rem,.6fr) 3.6rem; gap:5px; }
+      .row,.columns { padding-left:10px; padding-right:8px; }
+    }
+    @media (max-width:420px) {
+      nav button { min-height:44px; padding:.3rem .6rem; font-size:.87rem; }
+      .pin { font-size:.8rem; padding:5px 7px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <header class="review">
+      <p>未载入录音的条目显示示例时长。</p>
+      <nav aria-label="比较浏览方式">
+        <button id="mode-map" type="button" aria-pressed="true" aria-controls="map-panel">场景地图</button>
+        <button id="mode-index" type="button" aria-pressed="false" aria-controls="index-panel">录音目录</button>
+      </nav>
+    </header>
+    <h1>地方声音档案馆</h1>
+    <section class="spread" id="map-panel" aria-label="按场景选择">
+      <div class="map" id="map">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <aside class="detail" aria-live="polite">
+        <p class="field" id="scene"></p>
+        <h2 id="selected-title"></h2>
+        <span class="time" id="selected-time"></span>
+        <p id="selected-note"></p>
+      </aside>
+    </section>
+    <section class="index" id="index-panel" aria-label="按档案条目选择" hidden>
+      <div class="columns" aria-hidden="true"><span>记录名称</span><span>场景</span><span>时长对照</span><span class="duration">分:秒</span></div>
+      <div id="rows"></div>
+      <aside class="annotation" aria-live="polite"><h2 id="index-title"></h2><p id="index-note"></p></aside>
+    </section>
+    <section class="listening" aria-labelledby="listen-title">
+      <div>
+        <h2 id="listen-title">本地试听</h2>
+        <p id="file-status" aria-live="polite"></p>
+      </div>
+      <button id="pick-file" type="button">选择录音</button>
+      <input id="audio-file" type="file" accept="audio/*,.wav,.mp3,.ogg,.m4a,.flac,.aac" hidden>
+      <audio id="audio" aria-label="本地录音播放器" controls preload="metadata" hidden></audio>
+    </section>
+  </main>
+  <script>
+    const recordings = [
+      {title:"渡船靠岸", place:"渡口", seconds:42, x:26, y:56, note:"渡船减速，绳索收紧，船身轻碰码头。"},
+      {title:"晨市叫卖", place:"街市", seconds:68, x:71, y:36, note:"摊主拉长最后一个音节，隔壁的应答接了上来。"},
+      {title:"雨滴落瓦", place:"屋檐", seconds:31, x:76, y:80, note:"雨点先落上瓦面，再沿着檐口断续滴下。"}
+    ];
+    const clock = seconds => String(Math.floor(seconds / 60)).padStart(2,"0")+":"+String(Math.floor(seconds) % 60).padStart(2,"0");
+    const byId = id => document.getElementById(id);
+    const places = [], rows = [];
+    const files = new Map();
+    const player = byId("audio");
+    let active = 0;
+    function durationOf(index) {
+      return files.has(index) ? files.get(index).seconds : recordings[index].seconds;
+    }
+    function refreshDurations() {
+      const durations = recordings.map((_, index)=>durationOf(index));
+      const longest = Math.max(1,...durations);
+      durations.forEach((value,index)=>{
+        const label = value === null ? "—" : clock(value);
+        places[index].querySelector("span").textContent=label;
+        rows[index].querySelector(".duration").textContent=label;
+        rows[index].querySelector(".scale i").style.width=(100*(value || 0)/longest)+"%";
+        const durationKind = files.has(index) ? "本地录音" : "示例时长";
+        const description = recordings[index].title + "，" + durationKind + (value === null ? "时长未知" : " "+label);
+        places[index].setAttribute("aria-label",description);
+        rows[index].setAttribute("aria-label",description);
+        if (index === active) byId("selected-time").textContent=label;
+      });
+    }
+    function refreshPlayer() {
+      const asset=files.get(active);
+      byId("listen-title").textContent="试听 · "+recordings[active].title;
+      byId("pick-file").textContent=asset ? "更换录音" : "选择录音";
+      player.setAttribute("aria-label",recordings[active].title+"的本地录音");
+      player.hidden=!asset || asset.failed;
+      let status="请选择这条记录的本地音频，仅在此页试听。";
+      if(asset) status=asset.failed
+        ? asset.name+" 无法播放，请更换为浏览器支持的音频。"
+        : asset.name+" · 仅在本机使用，刷新后需重新选择。";
+      byId("file-status").textContent=status;
+    }
+    function changeSource() {
+      const asset=files.get(active);
+      player.pause();
+      if(asset) player.src=asset.url;
+      else player.removeAttribute("src");
+      player.load();
+      refreshPlayer();
+    }
+    function choose(index) {
+      if (index !== active) {
+        active = index;
+        changeSource();
+      }
+      const item=recordings[index];
+      byId("scene").textContent=item.place;
+      byId("selected-title").textContent=item.title;
+      byId("selected-note").textContent=item.note;
+      byId("index-title").textContent=item.title;
+      byId("index-note").textContent=item.note;
+      [...places,...rows].forEach(button=>button.setAttribute("aria-pressed",String(Number(button.dataset.index)===index)));
+      refreshDurations();
+      refreshPlayer();
+    }
+    recordings.forEach((item,index)=>{
+      const pin=document.createElement("button"), row=document.createElement("button");
+      pin.className="pin"; pin.style.left=item.x+"%"; pin.style.top=item.y+"%";
+      pin.textContent=item.title;
+      const duration=document.createElement("span"); duration.textContent=clock(item.seconds); pin.append(duration);
+      row.className="row";
+      const name=document.createElement("strong"), place=document.createElement("span");
+      name.textContent=item.title; place.textContent=item.place;
+      const scale=document.createElement("span"), bar=document.createElement("i");
+      scale.className="scale"; scale.setAttribute("aria-hidden","true"); scale.append(bar);
+      const time=duration.cloneNode(true); time.className="duration";
+      row.append(name,place,scale,time);
+      for(const button of [pin,row]) {
+        button.type="button"; button.dataset.index=index; button.addEventListener("click",()=>choose(index));
+      }
+      byId("map").append(pin); byId("rows").append(row); places.push(pin); rows.push(row);
+    });
+    byId("pick-file").addEventListener("click",()=>byId("audio-file").click());
+    byId("audio-file").addEventListener("change",event=>{
+      const file=event.target.files[0];
+      if(!file) return;
+      const previous=files.get(active);
+      const asset={name:file.name,url:URL.createObjectURL(file),seconds:null,failed:false};
+      files.set(active,asset);
+      changeSource();
+      if(previous) URL.revokeObjectURL(previous.url);
+      event.target.value="";
+      refreshDurations();
+    });
+    function updateDuration() {
+      const asset=files.get(active);
+      if(asset && player.currentSrc===asset.url && Number.isFinite(player.duration)) {
+        asset.seconds=player.duration;
+        asset.failed=false;
+        refreshDurations();
+        refreshPlayer();
+      }
+    }
+    player.addEventListener("loadedmetadata",updateDuration);
+    player.addEventListener("durationchange",updateDuration);
+    player.addEventListener("error",()=>{
+      const asset=files.get(active);
+      if(asset && player.currentSrc===asset.url) {
+        asset.failed=true; asset.seconds=null; refreshPlayer(); refreshDurations();
+      }
+    });
+    function setMode(showMap) {
+      byId("map-panel").hidden=!showMap; byId("index-panel").hidden=showMap;
+      byId("mode-map").setAttribute("aria-pressed",String(showMap));
+      byId("mode-index").setAttribute("aria-pressed",String(!showMap));
+      if(showMap) drawMap();
+    }
+
+    // Original schematic of the shore. Its three landmarks line up with the HTML controls.
+    function drawMap() {
+      const canvas=document.querySelector("canvas");
+      const box=canvas.getBoundingClientRect(); if(!box.width) return;
+      const ratio=window.devicePixelRatio || 1;
+      canvas.width=Math.round(box.width*ratio); canvas.height=Math.round(box.height*ratio);
+      const c=canvas.getContext("2d"); c.scale(canvas.width/800,canvas.height/480);
+      let seed=38127;
+      function random() { seed=(Math.imul(seed,1664525)+1013904223)>>>0; return seed/4294967296; }
+      function line(points,color,width=1) {
+        c.beginPath(); points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y)); c.strokeStyle=color; c.lineWidth=width; c.stroke();
+      }
+      function shape(points,color,edge) {
+        c.beginPath(); points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y)); c.closePath(); c.fillStyle=color; c.fill();
+        if(edge){c.strokeStyle=edge;c.lineWidth=1.5;c.stroke();}
+      }
+      c.fillStyle="#284e4c"; c.fillRect(0,0,800,480);
+      for(let i=0;i<650;i++){
+        const x=random()*800,y=random()*480,w=5+random()*34;
+        line([[x,y],[x+w*.48,y-2],[x+w,y-1]],i%4?"#547271":"#91a39a",.8);
+      }
+      c.save(); c.beginPath(); c.moveTo(145,-15);
+      c.bezierCurveTo(340,48,202,97,278,178); c.bezierCurveTo(320,218,360,219,322,299);
+      c.bezierCurveTo(297,360,424,392,468,500); c.lineTo(820,500); c.lineTo(820,-15); c.closePath();
+      c.fillStyle="#d8d1b3"; c.fill(); c.strokeStyle="#b9c9b8"; c.lineWidth=9; c.stroke(); c.clip();
+      for(let i=0;i<4900;i++){const x=random()*800,y=random()*480; c.fillStyle=i%2?"#b9b499":"#e4dfc6";c.fillRect(x,y,1+random()*2,1);}
+      const streets=[[[235,-25],[411,100],[516,193],[675,280],[831,380]],[[310,290],[457,250],[623,171],[820,117]],[[430,510],[481,421],[551,357],[662,293],[806,253]]];
+      for(const street of streets){line(street,"#aeaa90",12);line(street,"#efe9ce",9);}
+      function house(x,y,w,h,tone) {
+        const roof=[[x,y],[x+w,y-9],[x+w+12,y+h-9],[x+12,y+h]];
+        shape(roof,tone,"#596457"); line([[x+5,y+h*.45],[x+w+5,y+h*.45-9]],"#e1d8be",1.3);
+        for(let off=7;off<w;off+=7)line([[x+off,y-1],[x+off+9,y+h-5]],"#767f6c",.7);
+      }
+      for(const [cx,cy,cols,nrows] of [[374,25,5,2],[552,75,5,2],[585,208,3,2],[483,280,3,2],[584,348,4,3]]){
+        for(let y=0;y<nrows;y++)for(let x=0;x<cols;x++){
+          const ox=cx+x*34+y*5,oy=cy+y*31-x*8;house(ox,oy,24+random()*4,16+random()*6,y%2?"#b0b197":"#a1a78e");
+        }
+      }
+      for(let i=0;i<105;i++){
+        const x=322+random()*500,y=random()*500;
+        if(!((x>681&&y<88)||(x>360&&x<483&&y>96&&y<182)||(x>664&&y>408)))continue;
+        c.fillStyle="#788f72"; c.beginPath(); c.arc(x,y,4+random()*5,0,Math.PI*2); c.fill();
+        line([[x,y-3],[x-3,y+4]],"#526952",.8);
+      }
+      c.restore();
+      shape([[218,254],[313,231],[318,244],[223,271]],"#635e4c","#393f37");
+      for(let i=0;i<14;i++)line([[222+i*6.5,254-i*1.6],[226+i*6.5,268-i*1.6]],"#b1a788",1);
+      shape([[184,272],[193,266],[223,282],[226,292],[218,295],[187,280]],"#eee0be","#334a44");
+      line([[191,272],[215,285]],"#a74630",3);
+    }
+    byId("mode-map").addEventListener("click",()=>setMode(true));
+    byId("mode-index").addEventListener("click",()=>setMode(false));
+    window.addEventListener("resize",drawMap); choose(0); setMode(true);
+  </script>
+</body>
+</html>

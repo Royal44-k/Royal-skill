@@ -7,3 +7,6 @@ plugins/** -text
 /THIRD_PARTY_NOTICES.md text eol=lf
 /catalog/** text eol=lf
 /docs/** text eol=lf
+
+# Preserve the original reference guide bytes.
+/2026_GitHub_热门_Agent_Skills_精选指南.txt -text

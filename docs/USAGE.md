@@ -18,7 +18,7 @@
 
 优先通过 Codex 的插件入口安装对应原插件，以配置其工具、授权与运行环境。
 
-本仓库 `plugins/` 保留了 5 组插件的快照目录，包含技能引用的配套资料以及原始插件元数据。它们用于阅读、研究、对比和按许可复用；不能保证直接复制一个 `SKILL.md` 即可运行完整插件。安装与授权应按原插件说明进行。
+本仓库 `plugins/` 保留已归档插件技能的快照目录及配套资料。它们用于阅读、研究、对比和按许可复用；不能保证直接复制一个 `SKILL.md` 即可运行完整插件。安装与授权应按原插件说明进行。
 
 - Build iOS Apps：部分功能依赖 macOS、Xcode、模拟器和 XcodeBuildMCP。
 - HyperFrames / Remotion：需要对应 CLI、Node.js 及视频工作流所需工具，具体版本以技能说明为准。
@@ -26,7 +26,7 @@
 - Superpowers：部分流程涉及代理、Git 和测试命令，须适配当前运行环境。
 - StyTrix 个人技能：需要 StyTrix MCP/CLI、账号及相关服务授权。
 
-Figma、Product Design、Sites 与 Plugin Management 的正文未收录。请从[对应获取索引](../catalog/plugins/)安装原插件。
+获取索引条目可在 Codex 插件入口查找原插件。系统技能随 Codex 提供，见[系统技能目录](../catalog/system.md)。
 
 ## 维护和校验
 

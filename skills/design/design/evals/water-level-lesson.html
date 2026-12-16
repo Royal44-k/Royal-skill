@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>水位观察 · 哪一段上升得更快？</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f2f5ee;
+      --sheet: #fcfcf5;
+      --ink: #143937;
+      --quiet: #455e58;
+      --line: #a4b7aa;
+      --water: #176f71;
+      --mark: #9c381e;
+      font: 16px/1.55 system-ui, "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    main { max-width: 1440px; margin: auto; padding: 18px clamp(16px,5vw,80px) 28px; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--ink); }
+    .title { font: bold clamp(18px,2vw,25px)/1.2 "SimSun",serif; }
+    button,select { font:inherit; }
+    button { cursor:pointer; padding:10px 15px; border:1px solid var(--line); background:var(--sheet); color:var(--ink); min-height:44px; }
+    button:focus-visible,#question:focus-visible,select:focus-visible { outline:3px solid var(--mark); outline-offset:3px; }
+    button:hover { border-color:var(--ink); }
+    .role { display:flex; align-items:center; gap:10px; }
+    .role label { font-size:.85rem; color:var(--quiet); }
+    select { color:var(--ink); border:1px solid var(--line); border-radius:0; background:var(--sheet); padding:7px; min-height:44px; }
+    .heading { padding:clamp(18px,4vw,48px) 0 clamp(14px,2.4vw,30px); }
+    .heading p { font-size:.94rem; font-weight:650; color:var(--water); margin:0 0 7px; }
+    h1 { font:700 clamp(29px,4.7vw,68px)/1.22 "Songti SC","SimSun",serif; margin:0; }
+    h1 span { display:inline-block; }
+    .spread { display:grid; grid-template-columns:minmax(0,1.8fr) minmax(290px,1fr); align-items:start; border-top:2px solid var(--ink); }
+    figure { position:relative; margin:0; padding:14px clamp(12px,2vw,28px) 12px; background:var(--sheet); border:1px solid var(--line); border-top:0; min-width:0; }
+    figcaption,.x-axis { color:var(--quiet); font-weight:600; font-size:clamp(14px,1.2vw,20px); }
+    .x-axis { text-align:right; }
+    canvas { display:block; width:100%; height:clamp(240px,30vw,430px); }
+    aside { padding:clamp(17px,2.4vw,36px); }
+    h2 { margin:0 0 8px; font-size:clamp(19px,2.1vw,30px); }
+    .support { color:var(--quiet); margin:0 0 16px; }
+    .choices { display:flex; flex-wrap:wrap; gap:8px; }
+    .choices button { flex:1 1 98px; }
+    .choices button[aria-pressed=true] { border-color:var(--ink); background:var(--ink); color:#fff; }
+    #feedback { font-weight:650; margin:12px 0 0; }
+    #feedback:empty { display:none; }
+    .formula { border-left:3px solid var(--water); padding-left:13px; margin:16px 0; }
+    .formula div { display:grid; gap:2px; margin:9px 0; }
+    .formula small { color:var(--quiet); font-size:.86em; }
+    .formula strong { font:600 clamp(17px,1.55vw,24px)/1.5 system-ui,"Microsoft YaHei",sans-serif; font-variant-numeric:tabular-nums; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .primary { background:var(--ink); border-color:var(--ink); color:white; }
+    [hidden] { display:none!important; }
+    @media (max-width:760px) {
+      main { padding-top:10px; }
+      .spread { grid-template-columns:1fr; }
+      aside { padding:16px 0 0; }
+      figure { padding:8px; }
+      canvas { height:235px; }
+      .heading { padding:17px 0; }
+      .heading p { font-size:.86rem; }
+    }
+    @media (min-width:761px) {
+      body[data-role=teacher] .support, body[data-role=teacher] aside button, body[data-role=teacher] #feedback { font-size:clamp(18px,1.6vw,27px); }
+      body[data-role=teacher] .heading { padding:clamp(18px,3.8vh,40px) 0 clamp(14px,2.5vh,26px); }
+      body[data-role=teacher] canvas { height:clamp(220px,44vh,420px); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="title">水位观察</div>
+      <div class="role"><label for="role">视图</label><select id="role"><option value="student">学生练习</option><option value="teacher">教师投影</option></select></div>
+    </header>
+    <div class="heading"><p id="stage">读图练习 · 1 / 2</p><h1 id="question" tabindex="-1"><span>哪一段水位</span><span>上升得更快？</span></h1></div>
+    <div class="spread">
+      <figure><figcaption>水位（厘米）</figcaption><canvas id="graph" role="img"></canvas><div class="x-axis">时间（分钟）</div></figure>
+      <aside>
+        <h2 id="prompt"></h2>
+        <p class="support" id="guide"></p>
+        <div id="choices" class="choices" role="group" aria-label="比较两段上升速度">
+          <button type="button" data-choice="0"></button><button type="button" data-choice="1"></button>
+        </div>
+        <p id="feedback" aria-live="polite"></p>
+        <div id="formula" class="formula" hidden></div>
+        <div class="actions">
+          <button id="reveal" type="button" hidden>揭示依据</button>
+          <button id="again" type="button" hidden>返回题面</button>
+          <button id="next" type="button" class="primary" hidden>换一组数据</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script>
+    const datasets = [
+      [[0, 1], [2, 5], [6, 9]],
+      [[0, 1], [3, 4], [5, 7]]
+    ];
+    const byId = id => document.getElementById(id);
+    const choices = Array.from(document.querySelectorAll('[data-choice]'));
+    const graph = byId('graph');
+    let task = 0;
+    let role = location.hash === '#teacher' ? 'teacher' : 'student';
+    let selected = null;
+    let shown = false;
+    byId('role').value = role;
+
+    function intervals() {
+      const points = datasets[task];
+      return points.slice(1).map(([time,level], index) => {
+        const [startTime, startLevel] = points[index];
+        const minutes = time - startTime;
+        const rise = level - startLevel;
+        return {startTime,startLevel,time,level,minutes,rise,rate:rise/minutes};
+      });
+    }
+
+    function render() {
+      const parts = intervals();
+      const teacher = role === 'teacher';
+      const faster = parts[0].rate > parts[1].rate ? 0 : 1;
+      document.body.dataset.role = role;
+      byId('stage').textContent = task === 0 ? '读图练习 · 1 / 2' : '迁移练习 · 2 / 2';
+      byId('prompt').textContent = teacher ? '请观察两段折线' : '选择一个时段';
+      byId('guide').textContent = teacher ? '请学生先判断，并指出作判断用到的两处读数。' : '比较每段升了多少厘米、用了多少分钟。';
+      if (teacher && shown) {
+        byId('prompt').textContent = '用读数解释判断';
+        byId('guide').textContent = '两段上升的高度一样。请学生比较用时，说明为何每分钟的变化量不同。';
+      }
+      byId('choices').hidden = teacher;
+      choices.forEach((button,index) => {
+        const part = parts[index];
+        button.textContent = part.startTime + '—' + part.time + ' 分钟';
+        button.setAttribute('aria-pressed',String(selected === index));
+      });
+      let note = '';
+      if (shown) note = (faster === 0 ? '第一段' : '第二段') + '每分钟上升更多。';
+      else if (selected !== null) note = '两段上升的高度一样。再比较它们各自用了几分钟，然后重选。';
+      byId('feedback').textContent = note;
+      byId('formula').replaceChildren();
+      byId('formula').hidden = !shown;
+      if (shown) parts.forEach(part => {
+        const row = document.createElement('div');
+        const label = document.createElement('small');
+        label.textContent = part.startTime + '—' + part.time + ' 分钟';
+        const equation = document.createElement('strong');
+        equation.textContent = '(' + part.level + ' − ' + part.startLevel + ') ÷ ' + part.minutes + ' = ' + part.rate + ' 厘米/分';
+        row.append(label,equation);
+        byId('formula').append(row);
+      });
+      byId('reveal').hidden = !teacher || shown;
+      byId('again').hidden = !shown;
+      byId('next').hidden = !shown;
+      byId('next').textContent = task === 0 ? '换一组数据' : '回到第一题';
+      const reading = datasets[task].map(([time,level]) => time + '分钟时' + level + '厘米').join('，');
+      graph.setAttribute('aria-label','折线图。' + reading + '。');
+      drawGraph();
+    }
+
+    function drawGraph() {
+      const width = graph.clientWidth;
+      const height = graph.clientHeight;
+      if (!width || !height) return;
+      const scale = window.devicePixelRatio || 1;
+      graph.width = Math.round(width * scale);
+      graph.height = Math.round(height * scale);
+      const ctx = graph.getContext('2d');
+      ctx.setTransform(scale,0,0,scale,0,0);
+      const fontSize = width < 430 ? 14 : Math.min(24,Math.round(width/31));
+      ctx.font = fontSize + 'px "Microsoft YaHei",sans-serif';
+      const left = fontSize * 2.25, right = width - fontSize * 1.15;
+      const top = fontSize * 1.5, bottom = height - fontSize * 1.8;
+      const x = t => left + (right-left)*t/6;
+      const y = h => bottom - (bottom-top)*h/10;
+      function line(x1,y1,x2,y2,stroke) {
+        ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2);
+        ctx.strokeStyle = stroke; ctx.lineWidth = 1; ctx.stroke();
+      }
+      for (let h=0;h<=10;h+=2) {
+        line(left,y(h),right,y(h),'#c3d5ca');
+        ctx.fillStyle='#455e58'; ctx.textAlign='right';
+        ctx.fillText(String(h),left-8,y(h)+fontSize*.3);
+      }
+      for (let t=0;t<=6;t++) {
+        line(x(t),top,x(t),bottom,'#e1e9de');
+        ctx.fillStyle='#455e58'; ctx.textAlign='center';
+        ctx.fillText(String(t),x(t),bottom+fontSize*1.35);
+      }
+      const points=datasets[task];
+      ctx.beginPath(); ctx.moveTo(x(points[0][0]),bottom);
+      points.forEach(([t,h])=>ctx.lineTo(x(t),y(h)));
+      ctx.lineTo(x(points[2][0]),bottom); ctx.closePath();
+      ctx.fillStyle='rgba(36,139,145,.13)'; ctx.fill();
+      ctx.beginPath();
+      points.forEach(([t,h],index) => index ? ctx.lineTo(x(t),y(h)) : ctx.moveTo(x(t),y(h)));
+      ctx.lineWidth=3.5; ctx.strokeStyle='#176f71';ctx.stroke();
+      points.forEach(([t,h],index) => {
+        ctx.beginPath();ctx.arc(x(t),y(h),5,0,Math.PI*2);ctx.fillStyle='#fcfcf5';ctx.fill();ctx.lineWidth=2.5;ctx.stroke();
+        ctx.font='600 '+fontSize+'px "Microsoft YaHei",sans-serif';
+        ctx.fillStyle='#143937'; ctx.textAlign=index===0?'left':(index===2?'right':'center');
+        const lift = index === 0 ? 2 : 1;
+        ctx.fillText(h+' cm',x(t),y(h)-fontSize*lift);
+      });
+    }
+    function reset(taskIndex) {
+      task=taskIndex; selected=null; shown=false; render();
+    }
+    choices.forEach((button,index)=>button.addEventListener('click',()=>{
+      const parts=intervals();
+      selected=index;
+      shown=parts[index].rate > parts[1-index].rate;
+      render();
+    }));
+    byId('role').addEventListener('change',event=>{
+      role=event.target.value; reset(0);
+    });
+    byId('reveal').addEventListener('click',()=>{
+      shown=true; render(); byId('again').focus();
+    });
+    byId('again').addEventListener('click',()=>{
+      reset(task); (role==='teacher'?byId('reveal'):choices[0]).focus();
+    });
+    byId('next').addEventListener('click',()=>{
+      reset(1-task); byId('question').focus();
+    });
+    new ResizeObserver(drawGraph).observe(graph);
+    render();
+  </script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+================================================================================
+                2026年 GitHub 热门 Agent Skills 精选指南
+================================================================================
+
+一、2026 十大爆款单体 Skill（功能亮点与定位）
+--------------------------------------------------------------------------------
+1. Distilly（经验蒸馏器）
+   - 核心功能：提炼团队同事的专业知识、思维习惯与判断逻辑，转化为 AI 可复用的技能规范。
+   - 适用/特点：适合团队知识沉淀与新人带教。
+
+2. CLI Anything（AI 专属界面）
+   - 核心功能：解决传统图形界面（GUI）对 AI 难以读取的问题，为 AI 重新设计纯命令行交互层。
+   - 适用/特点：提升智能体操作复杂软件的稳定性。
+
+3. NVWA / 女娲（巨人思维库）
+   - 核心功能：封装历史名人与行业大师的思维框架与决策模型，让 AI 以顶尖专家视角推演问题。
+   - 适用/特点：适合战略规划、头脑风暴与复杂决策。
+
+4. Agent-Reach（千里眼顺风耳）
+   - 核心功能：打通 X、Reddit、YouTube、GitHub、B站、小红书、V2EX、雪球等平台的数据读取。
+   - 适用/特点：零 API 费用，让本地 Agent 看懂真实互联网。
+
+5. Humanizer（文本去 AI 味）
+   - 核心功能：识别并剔除文章中的机器套路与高频 AI 词汇，还原自然人类表达。
+   - 适用/特点：去除“AI 腔”效果极佳，但可能略微削弱原文的修辞冲击力。
+
+6. DiagramDesign（专业图解师）
+   - 核心功能：将复杂架构、流程与逻辑转化为高审美、结构严谨的专业可视化图表。
+   - 适用/特点：告别 AI 随手画出的简陋草图。
+
+7. OpenMontage（随身视频工作室）
+   - 核心功能：为 AI 配备完整的视频剪辑、镜头编排、字幕与多模态制作管线。
+   - 适用/特点：一站式实现自动化视频创作。
+
+8. Caveman（极简原始人）
+   - 核心功能：奉行“少废话、沉默是金”，强制压缩 AI 的客套话与冗余铺垫，直奔核心结论。
+   - 适用/特点：大幅节省 Token 消耗，提升阅读效率。
+
+9. Graphify（项目知识图谱）
+   - 核心功能：将整个代码库或项目文档转化为可交互查询的知识图谱，精准梳理依赖关系。
+   - 适用/特点：改代码前摸清全局影响，防止“改一处坏三处”。
+
+10. Superpowers（全流程工程教练）
+   - 核心功能：强制 AI 遵循“先出规格 -> 拆解计划 -> 子代理并行 TDD 开发 -> 代码审查”的严谨工作流。
+   - 适用/特点：彻底告别 AI 乱改代码的“玩具级”体验。
+
+
+二、九大必装高星标杆仓库（附星标与适用场景）
+--------------------------------------------------------------------------------
+1. Matt Pocock Skills（348.7k Stars）
+   - 仓库地址：https://github.com/mattpocock/skills
+   - 定位：真实工程师的模块化工作流套件。
+   - 亮点：内置 grill-me（写代码前对需求进行连环拷问，厘清所有边界条件）、tdd（测试驱动）与 domain-modeling 等小而美、可自由组合的技能。
+
+2. Superpowers（338.8k Stars）
+   - 仓库地址：https://github.com/obra/superpowers
+   - 定位：最硬核的 AI 软件开发方法论框架。
+   - 亮点：支持多子代理并行开发（Subagent-driven Development）、隔离 Git 工作树（Worktrees）及严格的红绿重构测试闭环，兼容 Claude Code、Cursor、Codex 等主流工具。
+
+3. Anthropic Official Skills（208.5k Stars）
+   - 仓库地址：https://github.com/anthropics/skills
+   - 定位：行业官方标准参考库（agentskills.io）。
+   - 亮点：提供 skill-creator（教 AI 帮你写新 Skill 的元技能）、frontend-design 以及生产级 Word/PDF/PPT/Excel 文档处理技能。
+
+4. UI/UX Pro Max Skill（164.2k Stars）
+   - 仓库地址：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   - 定位：跨平台全栈设计智能引擎。
+   - 亮点：内置 194 条行业设计推理规则、80 种可检索 UI 风格与 194 套配色方案，输入需求即可秒出完整 Design System，支持 React、Vue、SwiftUI 等 22 种技术栈。
+
+5. Taste-Skill（129.8k Stars）
+   - 仓库地址：https://github.com/Leonxlnx/taste-skill
+   - 定位：消除“AI 塑料感”的网页审美增强技能。
+   - 亮点：内置调色板与字体搭配引擎、真实摄影图库及无头浏览器视觉自检门禁（Gate），强制要求交付前通过多分辨率页面审查。
+
+6. Impeccable（127.0k Stars）
+   - 仓库地址：https://github.com/pbakaus/impeccable
+   - 定位：前端设计词汇表与质量审计器。
+   - 亮点：提供 bolder、quieter、polish、critique、audit 等 24 个精准设计指令及 63 条“去 AI 味”检测规则，支持浏览器实时热替换预览。
+
+7. Agent-Reach（120.9k Stars）
+   - 仓库地址：https://github.com/Panniantong/Agent-Reach
+   - 定位：全网跨平台信息检索与读取工具。
+   - 亮点：通过统一 CLI 让智能体直接读取和搜索 X、Reddit、YouTube、GitHub、B站、小红书、V2EX 与雪球行情，内置多级备选解析引擎。
+
+8. Scientific Agent Skills（60.7k Stars）
+   - 仓库地址：https://github.com/K-Dense-AI/scientific-agent-skills
+   - 定位：桌面端“AI 科学家”全能科研库。
+   - 亮点：集成 177 个经过验证的科研技能（涵盖生信、化学、药物研发、材料与临床研究）并打通 100 多个专业科学数据库。
+
+9. Awesome Agent Skills（38.1k Stars）
+   - 仓库地址：https://github.com/VoltAgent/awesome-agent-skills
+   - 定位：高质量人工精选技能导航站。
+   - 亮点：收录超过 1,490 个来自官方团队（Google、Cloudflare、Vercel、Stripe、OpenAI 等）与真实工程团队的高质量 Skill，严格过滤 AI 批量生成的注水提示词。
+
+
+三、实时榜单与检索入口（Rankings / List / Chart）
+--------------------------------------------------------------------------------
+1. 综合热度与评分榜：https://github.com/LinklyAI/best-skills
+   - 说明：每日聚合 GitHub Stars、社区讨论度与安装量，提供“值得安装评分”与 CSV 排行榜。
+
+2. 真实命令行安装量榜：https://skills.sh/
+   - 说明：统计 npx skills add 全网真实装机量的实时趋势榜。
+
+
+四、通用安装参考命令
+--------------------------------------------------------------------------------
+对于支持 Agent Skills 开放标准的工具（如 Claude Code、Cursor、Codex、OpenCode 等），可在终端使用以下命令一键安装：
+npx skills add <作者/仓库名>
+示例：npx skills add mattpocock/skills
+================================================================================

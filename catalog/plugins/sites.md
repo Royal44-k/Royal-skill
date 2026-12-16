@@ -1,28 +1,30 @@
-# Sites
+# sites
 
-来源插件：`sites` · 本地快照版本：`0.1.71` · 技能：3 项
+本机发现的版本：`1.1.7`。许可声明：`Proprietary`。
 
-## 收录方式
+收录技能用途和获取入口。
 
-本地插件清单将许可标为 `Proprietary`（专有）。本仓库仅收录重新编写的用途简介和获取入口，不复制该插件的技能正文或资源。
+在 Codex 的插件入口查找 **sites**。标为“仅在本机目录或缓存发现”的技能，是否可调用取决于插件版本与权限。
 
-在 Codex 的插件入口搜索并安装 **Sites**，完成该插件要求的授权后使用。
-
-[官方来源](https://openai.com/)
+[公开来源](https://chatgpt.com/)
 
 ## 技能
 
 ### sites-building
 
-- 调用名：`sites:sites-building`
-- 用途：构建完整网站。
+构建完整网站。 此项来自既有归档。
 
 ### sites-hosting
 
-- 调用名：`sites:sites-hosting`
-- 用途：发布和托管网站。
+发布和托管网站。 此项来自既有归档。
 
 ### sites-preview-troubleshooting
 
-- 调用名：`sites:sites-preview-troubleshooting`
-- 用途：诊断和恢复网站预览。
+诊断和恢复网站预览。 此项来自既有归档。
+
+### sites-remix
+
+基于现有站点制作改版。
+## 当前统一入口
+
+`sites:sites` 覆盖上述原有的构建、托管和预览能力。

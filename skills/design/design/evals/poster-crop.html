@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>岸边的声音 · 海报裁幅对照</title>
+  <style>
+    :root { color-scheme:light; --ink:#172e34; --paper:#f8f6ef; --muted:#486068; --accent:#984026; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:1rem/1.6 "Segoe UI","Microsoft YaHei",sans-serif; }
+    main { max-width:1100px; margin:auto; padding:34px clamp(16px,5vw,65px) 48px; }
+    header { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0 20px; border-bottom:1px solid #aeb8b3; padding-bottom:12px; }
+    h1 { margin:0; font:600 clamp(1.55rem,4vw,2.4rem)/1.4 "Songti SC","SimSun",serif; }
+    header small { color:var(--muted); }
+    .layout { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(210px,1fr); align-items:start; gap:clamp(20px,5vw,70px); margin-top:26px; }
+    figure { margin:0; width:100%; min-width:0; }
+    canvas { width:100%; height:auto; display:block; background:#e9dfbd; }
+    .tools { min-width:0; }
+    .switches { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 24px; }
+    button { font:inherit; font-size:.9rem; line-height:1.2; min-height:44px; padding:8px 11px; color:var(--ink); border:1px solid #afb8af; background:transparent; cursor:pointer; }
+    button[aria-pressed=true] { border-color:var(--ink); background:var(--ink); color:#fff; }
+    button:focus-visible { outline:3px solid #b75a31; outline-offset:3px; }
+    h2 { font-size:1.05rem; margin:0 0 6px; }
+    p { margin:0; color:var(--muted); }
+    dl { display:grid; grid-template-columns:1fr auto; margin:18px 0 12px; }
+    dt,dd { margin:0; padding:7px 0; border-top:1px solid #bec6be; }
+    dd { font-variant-numeric:tabular-nums; } .cut { color:var(--accent); }
+    .note { font-size:.84rem; }
+    @media(max-width:720px) { main { padding-top:16px; } .layout { display:flex; flex-direction:column; gap:14px; margin-top:14px; }
+      .tools { display:contents; } .switches { order:0; margin:0; } figure { order:1; } .report { order:2; width:100%; } }
+    @media print { main { padding:0; } .layout { display:block; margin:0; } header,.tools { display:none; } canvas { max-height:96vh; width:auto; max-width:100%; margin:auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>海报裁幅对照</h1><small>岸边的声音 · 展览海报设计样例</small></header>
+  <section class="layout" aria-label="海报与裁切结果">
+    <figure><canvas id="poster" width="1080" height="1350" role="img" aria-label="岸边的声音展览海报，含四台风格不同的旧收音机。"></canvas></figure>
+    <div class="tools">
+      <div class="switches" role="group" aria-label="切换版本">
+        <button data-version="original" aria-pressed="true" aria-controls="poster report">竖版原稿</button>
+        <button data-version="crop" aria-pressed="false" aria-controls="poster report">中心裁方</button>
+        <button data-version="square" aria-pressed="false" aria-controls="poster report">方图重排</button>
+      </div>
+      <div class="report" id="report" aria-live="polite">
+        <h2 id="size"></h2><p id="summary"></p>
+        <dl id="coverage"></dl><p class="note">百分比表示指定信息框在裁幅内保留的面积。二维码是含静区的测试占位。</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  "use strict";
+  const canvas = document.getElementById("poster"), ctx = canvas.getContext("2d");
+  const ink="#143b41", cream="#f4eacb", red="#ad4529", blue="#447a79";
+  const originals={
+    title:[72,80,915,220], illustration:[132,330,940,875], open:[72,940,620,1010],
+    deadline:[72,1185,640,1265], qr:[790,1160,930,1300]
+  };
+  const square={
+    title:[72,55,915,195], illustration:[132,210,940,720], open:[72,745,620,815],
+    deadline:[72,865,640,945], qr:[790,835,930,975]
+  };
+  const names={title:"展名",illustration:"收音机主体",open:"开展时间",deadline:"报名截止",qr:"二维码与静区"};
+  const view={
+    original:{size:"1080 × 1350", summary:"两处日期分别回答什么时候开展、什么时候结束报名。"},
+    crop:{size:"1080 × 1080 · 中心裁切", summary:"保留原稿纵坐标 135 至 1215。展名上沿、报名截止与二维码进入裁切区。"},
+    square:{size:"1080 × 1080 · 独立排版", summary:"收音机图组移至展名下方，两组日期与报名入口排进方图的下半部。"}
+  };
+  function fill(color,x,y,w,h){ctx.fillStyle=color;ctx.fillRect(x,y,w,h);}
+  function box(color,x,y,w,h,r=0){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill();}
+  function oval(color,x,y,rx,ry){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,2*Math.PI);ctx.fill();}
+  function stroke(color,width,points){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();
+    points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();}
+  function label(color,font,t,x,y,maxWidth){ctx.fillStyle=color;ctx.font=font;ctx.textBaseline="alphabetic";
+    if(maxWidth===undefined)ctx.fillText(t,x,y);else ctx.fillText(t,x,y,maxWidth);}
+  function tuningScale(x,y,w,needle){
+    box(cream,x,y,w,23,2);
+    for(let i=0;i<20;i++) fill(ink,x+4+i*(w-8)/19,y+3,1.5,i%4===0?10:5);
+    fill(red,x+w*needle,y+2,3,18);
+  }
+  function knob(x,y,r,bodyColor){
+    oval(ink,x+1,y+2,r,r);oval(bodyColor,x,y,r-2,r-2);
+    stroke(ink,3,[[x,y],[x+2,y-r+3]]);
+  }
+  function radio(x,y,style){
+    ctx.save();ctx.translate(x,y);
+    const palette=[["#813f30","#cb8b56"],["#548680","#cbd3ae"],["#b27b32","#e6bf77"],["#344b55","#8b9b93"]];
+    const [housing,trim]=palette[style];
+    if(style===1||style===3){ctx.strokeStyle=ink;ctx.lineWidth=7;ctx.beginPath();
+      ctx.roundRect(65,13,158,50,12);ctx.stroke();}
+    if(style===1)stroke(ink,4,[[260,41],[279,8],[289,-8]]);
+    box(ink,18,195,36,13,3);box(ink,237,195,36,13,3);
+    box(ink,0,41,300,157,style===0?27:12);
+    box(housing,5,45,290,147,style===0?22:8);
+    if(style===0){
+      box(trim,16,56,183,123,12);
+      for(let j=0;j<12;j++)box(ink,25,66+j*9,162,3,2);
+      tuningScale(207,64,76,.43);knob(246,131,25,cream);
+    }else if(style===1){
+      tuningScale(20,56,260,.67);
+      for(let j=0;j<9;j++)for(let k=0;k<23;k++)oval(ink,24+k*8,95+j*9,2,2);
+      knob(246,123,23,trim);knob(246,165,10,trim);
+    }else if(style===2){
+      oval(ink,80,117,55,55);oval(trim,80,117,49,49);
+      ctx.save();ctx.beginPath();ctx.arc(80,117,47,0,2*Math.PI);ctx.clip();
+      for(let j=0;j<19;j++)stroke(housing,3,[[22,65+j*6],[137,65+j*6]]);ctx.restore();
+      tuningScale(156,71,120,.31);knob(187,143,18,trim);knob(245,143,18,trim);
+    }else{
+      box(trim,14,57,202,122,4);
+      for(let k=0;k<26;k++)fill(ink,22+k*7.4,64,2,107);
+      tuningScale(224,64,58,.68);knob(253,125,19,trim);fill(cream,238,160,29,4);
+    }
+    ctx.restore();
+  }
+  function drawGroup([x,y,right,bottom]){
+    const w=right-x,h=bottom-y;
+    ctx.save();ctx.translate(x,y);ctx.scale(w/808,h/545);
+    box("#c0c6a9",0,0,808,545,2);
+    for(let j=0;j<12;j++){
+      ctx.strokeStyle="#929f8a";ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(0,20+j*44);
+      ctx.bezierCurveTo(270,-35+j*42,458,91+j*37,808,40+j*44);ctx.stroke();
+    }
+    radio(58,38,0);radio(449,38,1);radio(58,287,2);radio(449,287,3);ctx.restore();
+  }
+  function drawQR([x,y,right,bottom]){
+    const w=right-x,h=bottom-y;fill("#fff8e4",x,y,w,h);ctx.strokeStyle=ink;ctx.lineWidth=2;
+    ctx.strokeRect(x+12,y+12,w-24,h-24);stroke("#acb29c",1.3,[[x+22,y+22],[right-22,bottom-22]]);
+    stroke("#acb29c",1.3,[[x+22,bottom-22],[right-22,y+22]]);fill("#fff8e4",x+17,y+h*.38,w-34,34);
+    ctx.textAlign="center";label(ink,'600 20px "Microsoft YaHei",sans-serif',"测试占位",x+w/2,y+h*.55,w-33);ctx.textAlign="left";
+  }
+  function drawDate(bounds,text,color){
+    const [x,y,r,b]=bounds;
+    fill(color,x,y+1,36,5);label(color,'600 46px "Microsoft YaHei",sans-serif',text,x,b-10,r-x);
+  }
+  function draw(version){
+    const areas=version==="square"?square:originals, shift=version==="crop"?135:0;
+    canvas.height=version==="original"?1350:1080;ctx.save();ctx.translate(0,-shift);
+    fill(cream,0,0,1080,version==="square"?1080:1350);
+    const [x,y,r,b]=areas.title;
+    label(ink,'bold 141px "SimSun","Songti SC",serif',"岸边的声音",x,b-17,r-x);
+    label(ink,'24px "Microsoft YaHei",sans-serif',"旧收音机藏品展",x,version==="square"?1024:b+52);
+    drawGroup(areas.illustration);drawDate(areas.open,"12月14日 14:00 开展",ink);
+    drawDate(areas.deadline,"12月12日 18:00 报名截止",red);drawQR(areas.qr);ctx.restore();
+    document.getElementById("size").textContent=view[version].size;
+    document.getElementById("summary").textContent=view[version].summary;
+    const accessibleCopy=version==="crop"?"展名残缺，开展时间为12月14日14:00，报名截止和二维码被截断。":"展名岸边的声音。四台旧收音机。12月14日14:00开展，12月12日18:00报名截止。右下角为二维码测试占位。";
+    canvas.setAttribute("aria-label",accessibleCopy+view[version].summary);
+    const list=document.getElementById("coverage");list.replaceChildren();
+    for(const [key,[left,top,right,bottom]] of Object.entries(areas)){
+      const visibleH=Math.max(0,Math.min(bottom,shift+canvas.height)-Math.max(top,shift));
+      const percent=100*visibleH/(bottom-top);
+      const dt=document.createElement("dt"),dd=document.createElement("dd");
+      dt.textContent=names[key];dd.textContent=percent===100?"100%":percent.toFixed(1)+"%";
+      if(percent<100)dd.className="cut";list.append(dt,dd);
+    }
+    for(const btn of document.querySelectorAll("[data-version]")) btn.setAttribute("aria-pressed",String(btn.dataset.version===version));
+  }
+  document.querySelectorAll("[data-version]").forEach(b=>b.addEventListener("click",()=>draw(b.dataset.version)));
+  draw("original");
+</script>
+</body>
+</html>

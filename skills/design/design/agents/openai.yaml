@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design · 审美设计技能包"
+  short_description: "按作品选用视觉、交互与 Claude 创作方法，匹配所需的设计工具"
+  default_prompt: "用 $design 为这次制作选择合适的模块，并在实际交付尺寸下检验设计。"

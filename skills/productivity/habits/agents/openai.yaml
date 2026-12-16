@@ -1,0 +1,6 @@
+interface:
+  display_name: "Habits · 个人判断与协作习惯"
+  short_description: "把个人判断方式与创作偏好落实到研究、设计、学习、协作和实际交付"
+  default_prompt: "使用 $habits，结合当前项目和我已确认的偏好完成这项任务。"
+policy:
+  allow_implicit_invocation: true

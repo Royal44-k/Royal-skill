@@ -1,29 +1,47 @@
 # 来源与版本
 
-快照日期：2026-09-28。范围为本次 Codex 会话实际可用的非系统技能。
+本机盘点日期：2026-12-16。
 
-## 个人目录
+## 盘点范围
 
-18 项来自用户的 Codex 技能目录及兼容技能目录。为避免公开本机信息，此处不记录绝对路径。安装在个人目录中的技能可能来自第三方；保留原有作者声明与许可证，没有新增统一开源授权。
+- 扫描 Codex 用户技能目录、兼容技能目录、系统内置技能和本机插件缓存，共 218 份 `SKILL.md`。合并同一命名空间的多版本后，识别出 217 个入口。
+- 按普通技能名和插件限定名匹配既有索引。原索引保留，仓库里已有的技能继续使用原归档版本。兼容入口和已合并的入口见[分类索引](catalog/README.md#兼容与统一入口)。
+- “会话可用”表示整理时位于当前 Codex 会话的技能清单。“仅在本机目录或缓存发现”表示盘点发现的额外入口。“既有归档”沿用历史索引。
+- “本机版本”来自安装与缓存。“归档基准”是现有插件组开始归档时的版本。每项技能实际收录版本见 `catalog/skills.json` 的 `sourceVersion` 字段。
 
-## 插件来源
+## 系统和个人目录
 
-| 插件 | 快照版本 | 作者 / 提供方 | 本地声明许可 | 来源 | 收录 |
-|---|---|---|---|---|
-| build-ios-apps | 0.1.2 | OpenAI | MIT | [来源](https://github.com/openai/plugins) | 完整文件 |
-| figma | 13.0.0 | Figma, Inc. | not-declared | [来源](https://www.figma.com) | 获取索引 |
-| hyperframes | 0.1.2 | HeyGen | Apache-2.0 | [来源](https://github.com/heygen-com/hyperframes) | 完整文件 |
-| product-design | 0.1.56 | OpenAI | Proprietary | Codex 原插件 | 获取索引 |
-| remotion | 1.0.7 | Remotion | MIT | [来源](https://github.com/remotion-dev/remotion) | 完整文件 |
-| sites | 0.1.71 | OpenAI | Proprietary | [来源](https://openai.com/) | 获取索引 |
-| superpowers | 6.4.2 | Jesse Vincent | MIT | [来源](https://github.com/obra/superpowers) | 完整文件 |
-| vercel | 0.21.4 | Vercel Labs | Apache-2.0 | [来源](https://github.com/vercel/vercel-plugin) | 完整文件 |
-| plugin-management | 0.1.0 | OpenAI | Proprietary | Codex 原插件 | 获取索引 |
+- 系统内置：见 [OpenAI Skills](https://github.com/openai/skills/tree/main/skills/.system) 与[系统目录](catalog/system.md)。
+- 个人目录包含用户自建和第三方技能。相应的来源与许可随技能或在[许可说明](THIRD_PARTY_NOTICES.md)中记录。
 
-## 范围说明
+## 插件
 
-- 系统技能目录 `.system`、内置插件来源 `openai-bundled` 和 `openai-primary-runtime` 均不收录。
-- Product Design 的本地包还包含内部辅助文件；本索引只记录本次会话公开可用的 5 项，避免将内部文件计作额外可用技能。
-- 配套脚本、参考资料、模板、声明和必要资源随完整技能一起保存。缓存和本地配置排除记录见 [files.json](catalog/files.json)。
-- 快照版本来自本机插件包；上游仓库当前版本可能不同。未声称这些文件等同于上游最新版本。
-- 原文内已有的示例路径、工具名和平台说明予以保留；不包含本机账号的认证材料。
+| 插件 | 归档基准 | 本机版本 | 许可声明 | 数量 | 来源 |
+| --- | --- | --- | --- | --- | --- |
+| build-ios-apps | 0.1.2 | 0.1.2 | MIT | 9 | [公开来源](https://github.com/openai/plugins) |
+| canva | 17.0.5 | 17.0.5 | Apache-2.0 | 4 | [公开来源](https://github.com/openai/plugins/tree/main/plugins/canva) |
+| cloud-environment | 0.2.6 | 0.2.6 | not-declared | 2 | [公开来源](https://developers.openai.com/codex/cloud) |
+| computer-use | 26.1209.22210 | 26.1209.22210 | Proprietary | 1 | Codex 原插件 |
+| defense-factory | 0.1.17 | 0.1.17 | Proprietary | 25 | [公开来源](https://openai.com/index/introducing-codex-security/) |
+| documents | 26.1123.11515 | 26.1123.11515 | MIT | 1 | Codex 原插件 |
+| figma | 13.0.0 | 26.0.0 | not-declared | 19 | [公开来源](https://www.figma.com) |
+| hyperframes | 0.1.2 | 0.1.2 | Apache-2.0 | 5 | [公开来源](https://github.com/heygen-com/hyperframes) |
+| openai-templates | 0.1.1 | 0.1.1 | Proprietary | 20 | Codex 原插件 |
+| pages | 0.1.50 | 0.1.50 | Proprietary | 5 | [公开来源](https://chatgpt.com/) |
+| pdf | 26.1123.11515 | 26.1123.11515 | MIT | 1 | Codex 原插件 |
+| plan | 0.44.1 | 0.44.1 | not-declared | 1 | Codex 原插件 |
+| plugin-management | 0.1.0 | 0.1.2-proactive.1 | Proprietary | 1 | Codex 原插件 |
+| presentations | 26.1123.11515 | 26.1123.11515 | MIT | 1 | Codex 原插件 |
+| product-design | 0.1.56 | 0.1.57 | Proprietary | 10 | Codex 原插件 |
+| remotion | 1.0.7 | 4.0.544 | MIT | 13 | [公开来源](https://github.com/remotion-dev/remotion) |
+| runway | 1.6.3 | 1.6.3 | not-declared | 2 | [公开来源](https://runwayml.com/) |
+| sites | 0.1.71 | 1.1.7 | Proprietary | 4 | [公开来源](https://chatgpt.com/) |
+| spreadsheets | 26.1123.11515 | 26.1123.11515 | MIT | 2 | Codex 原插件 |
+| suno | 0.1.1 | 0.1.1 | not-declared | 1 | [公开来源](https://suno.com/) |
+| superpowers | 6.4.2 | 7.1.0 | MIT | 15 | [公开来源](https://github.com/obra/superpowers) |
+| template-creator | 26.1123.11515 | 26.1123.11515 | Proprietary | 1 | Codex 原插件 |
+| vercel | 0.21.4 | 0.54.1 | Apache-2.0 | 60 | [公开来源](https://github.com/vercel/vercel-plugin) |
+| video-tool | 0.3.5 | 0.3.5 | Proprietary | 1 | [公开来源](https://chatgpt.com/) |
+| visualize | 1.1.0 | 1.1.0、1.0.132 | Proprietary | 1 | Codex 原插件 |
+| work-pets | 0.1.6 | 0.1.6 | Proprietary | 3 | Codex 原插件 |
+| write-like-me | 0.1.1 | 0.1.1 | Proprietary | 1 | Codex 原插件 |

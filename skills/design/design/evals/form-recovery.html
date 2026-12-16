@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>录音笔借用</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #172f32;
+      background: #f4f7f5;
+      font: 1rem/1.5 system-ui, "Microsoft YaHei", sans-serif;
+    }
+    main { max-width: 32rem; margin: auto; padding: 2rem 1.25rem; }
+    h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 .5rem; }
+    header p { margin: 0 0 1.75rem; color: #3b5557; }
+    label { display: block; margin: 1.1rem 0 .4rem; font-weight: 650; }
+    input, button { font: inherit; border-radius: .35rem; min-height: 3rem; }
+    input {
+      width: 100%; padding: .55rem .65rem;
+      border: 1px solid #61797a; background: white; color: inherit;
+    }
+    input:focus-visible, button:focus-visible { outline: 3px solid #11746e; outline-offset: 3px; }
+    input[aria-invalid="true"] { border: 2px solid #a13224; }
+    .error { margin: .4rem 0; color: #922b1e; }
+    button {
+      display: block; width: 100%; margin-top: 1.5rem;
+      background: #164b51; color: white; border: 0; padding: .55rem 1rem;
+    }
+    #result { color: #18423c; margin-top: .75rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>录音笔借用</h1>
+      <p id="pickup">领取日期为 2026 年 12 月 2 日。</p>
+    </header>
+    <form novalidate>
+      <label for="studio">工作室</label>
+      <input id="studio" required>
+      <label for="due">归还日期</label>
+      <input id="due" type="date" min="2026-12-02" required aria-describedby="pickup">
+      <p id="date-error" class="error" hidden></p>
+      <label for="phone">联系电话</label>
+      <input id="phone" type="tel" autocomplete="tel" required>
+      <button type="submit">提交借用</button>
+      <p id="result" role="status"></p>
+    </form>
+  </main>
+  <script>
+    const form = document.querySelector("form");
+    const due = document.getElementById("due");
+    const error = document.getElementById("date-error");
+    const result = document.getElementById("result");
+
+    function clearDateError() {
+      error.hidden = true;
+      error.textContent = "";
+      due.removeAttribute("aria-invalid");
+      due.setAttribute("aria-describedby", "pickup");
+    }
+
+    form.addEventListener("input", () => {
+      result.textContent = "";
+      if (due.validity.valid) clearDateError();
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      result.textContent = "";
+      if (!document.getElementById("studio").reportValidity()) return;
+      if (!due.validity.valid) {
+        error.textContent = due.validity.rangeUnderflow
+          ? "归还日期不能早于领取日，请选择 12 月 2 日或之后的日期。"
+          : "请选择归还日期。";
+        error.hidden = false;
+        due.setAttribute("aria-invalid", "true");
+        due.setAttribute("aria-describedby", "pickup date-error");
+        due.focus();
+        return;
+      }
+      clearDateError();
+      if (!document.getElementById("phone").reportValidity()) return;
+      result.textContent = "借用信息已通过本地演示校验。";
+    });
+  </script>
+</body>
+</html>

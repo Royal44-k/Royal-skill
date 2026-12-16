@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "algorithm": "sha256",
-  "snapshotDate": "2026-09-28",
+  "snapshotDate": "2026-12-16",
   "files": [
     {
       "path": "skills/cooking/chef-assistant/resources/evaluators/rubric_chef_assistant.json",
@@ -6442,6 +6442,3170 @@
       "sourcePath": "website/index.html",
       "bytes": 3835,
       "sha256": "e2295af222629b7e7eeca9989db0c45d22276da656218f5ed5856557cbe4282f"
+    },
+    {
+      "path": "plugins/canva/LICENSE",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "plugins/canva/skills/canva-apply-brand/SKILL.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "SKILL.md",
+      "bytes": 8421,
+      "sha256": "86778fd53a287d79462d3ddb5bbf45e74e439d3d278186d49e4c4bdc89e584b4"
+    },
+    {
+      "path": "plugins/canva/skills/canva-instagram-post/SKILL.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "SKILL.md",
+      "bytes": 5734,
+      "sha256": "95e0345286e9b4d9d924105a72c50322f7b8b767ca87ead2e6883e5e0f902e62"
+    },
+    {
+      "path": "plugins/canva/skills/canva-social-media-campaign/references/publish-links.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "references/publish-links.md",
+      "bytes": 3280,
+      "sha256": "4a25e1713eeb8ae3e74113f1b76043d9aa9d605199d8cc41836ff70b3affd88b"
+    },
+    {
+      "path": "plugins/canva/skills/canva-social-media-campaign/SKILL.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "SKILL.md",
+      "bytes": 27698,
+      "sha256": "94fd1c9608208c77d6a660bbafbc1b82b19c50dc0e9486a794391cc9f8bee1d8"
+    },
+    {
+      "path": "plugins/canva/skills/canva-thumbnail-maker/references/publish-links.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "references/publish-links.md",
+      "bytes": 3280,
+      "sha256": "4a25e1713eeb8ae3e74113f1b76043d9aa9d605199d8cc41836ff70b3affd88b"
+    },
+    {
+      "path": "plugins/canva/skills/canva-thumbnail-maker/SKILL.md",
+      "source": "plugin/canva@17.0.5",
+      "sourcePath": "SKILL.md",
+      "bytes": 5527,
+      "sha256": "dc99bbda5bba8aab2a7f7d48ef1989e434125c590a65c80b0b63f16df8491a81"
+    },
+    {
+      "path": "plugins/remotion/LICENSE",
+      "source": "plugin/remotion@4.0.544",
+      "sourcePath": "LICENSE",
+      "bytes": 1065,
+      "sha256": "1df205bece1fe707f818658a104844aba9a783e43f716642f5bf1286c18263c0"
+    },
+    {
+      "path": "plugins/remotion/skills/remotion-license/agents/openai.yaml",
+      "source": "plugin/remotion@4.0.544",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 300,
+      "sha256": "4dee64ca8039a03b64a64ec3430c2520990976391390be2779659489c5aec499"
+    },
+    {
+      "path": "plugins/remotion/skills/remotion-license/assets/remotion-icon.svg",
+      "source": "plugin/remotion@4.0.544",
+      "sourcePath": "assets/remotion-icon.svg",
+      "bytes": 1303,
+      "sha256": "5007669bd0555b0f4565b4e7176fa191310ab0039b2ed09d867a9270f5b0ce58"
+    },
+    {
+      "path": "plugins/remotion/skills/remotion-license/SKILL.md",
+      "source": "plugin/remotion@4.0.544",
+      "sourcePath": "SKILL.md",
+      "bytes": 498,
+      "sha256": "de248627990fc816d5e2f17caaa8be4de09b92ba0092d9e42a6f1aa6a8eae05a"
+    },
+    {
+      "path": "plugins/vercel/skills/access-protected-vercel-deployment/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 110,
+      "sha256": "04cab33f1dd8f1fd3c8b62f961ac45cad344220d0befc9eeda9d861a30c7e3fa"
+    },
+    {
+      "path": "plugins/vercel/skills/access-protected-vercel-deployment/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 7637,
+      "sha256": "24d295fa893a22b318f19d87fc52865fc0e26fe43abea62ce787769d00a79fc6"
+    },
+    {
+      "path": "plugins/vercel/skills/build-agents/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 104,
+      "sha256": "4a7a3f3e8b865932300be2ab47fb2de519768f3d88d7f3d33938218649a2d49d"
+    },
+    {
+      "path": "plugins/vercel/skills/build-agents/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 5754,
+      "sha256": "334a5f42b57d7536fae1971191dce34ad47487a17f21cab1cc6709d4119203fb"
+    },
+    {
+      "path": "plugins/vercel/skills/create-a-backend/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 190,
+      "sha256": "f5bd71e15004e4a8ef9b8baca09200876f12b7a1158efef4e401f3e728fd04a7"
+    },
+    {
+      "path": "plugins/vercel/skills/create-a-backend/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 5853,
+      "sha256": "0ac49fd640ce4928588b1f9be65c17540dcec0b51f3a6d5b5fad3e6e1074ba86"
+    },
+    {
+      "path": "plugins/vercel/skills/custom-metrics/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 106,
+      "sha256": "da0f2f115f01c5efac4b988ad9c15dd4bf90917aa8a7d308f21f9231ccec8dfd"
+    },
+    {
+      "path": "plugins/vercel/skills/custom-metrics/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 6528,
+      "sha256": "dda9871df28f58001367e6ee923912c3b41d3ed77a4ef665ce0552227760d4f1"
+    },
+    {
+      "path": "plugins/vercel/skills/domains/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 100,
+      "sha256": "98c661da8e8c16429d24bce0d36dd0498d9ab8e26998cf565932953f36cf25e5"
+    },
+    {
+      "path": "plugins/vercel/skills/domains/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 8921,
+      "sha256": "48d2b24366dae02b0e8bfe989b30127263f99105308687ab541518e96b613e49"
+    },
+    {
+      "path": "plugins/vercel/skills/is-agentic/agents/openai.yaml",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 107,
+      "sha256": "c863462b943431451a3ffa54f6e1826be055918fa82d8f4a1c5c8b5278809ad8"
+    },
+    {
+      "path": "plugins/vercel/skills/is-agentic/SKILL.md",
+      "source": "plugin/vercel@0.54.1",
+      "sourcePath": "SKILL.md",
+      "bytes": 4127,
+      "sha256": "de940bb2d220866c0172f133bb58ed1c0687a858a5d024ef219781a6653b4ee4"
+    },
+    {
+      "path": "skills/design/anatomy/.gitattributes",
+      "source": "personal/anatomy",
+      "sourcePath": ".gitattributes",
+      "bytes": 89,
+      "sha256": "cdd266359c792670902c16da138e75d6b10bba6251b1842191ab46939ae2c7aa"
+    },
+    {
+      "path": "skills/design/anatomy/.github/assets/dial-indicator.webp",
+      "source": "personal/anatomy",
+      "sourcePath": ".github/assets/dial-indicator.webp",
+      "bytes": 17360,
+      "sha256": "a1f0550e0938a3c76316fddd272792d5f50609cceca7217606b187868d7f4fe7"
+    },
+    {
+      "path": "skills/design/anatomy/.github/assets/raptor-engine-apart.webp",
+      "source": "personal/anatomy",
+      "sourcePath": ".github/assets/raptor-engine-apart.webp",
+      "bytes": 35144,
+      "sha256": "db1bee237411d26d97e2e88f60949a75f9f160a0139d03382f46a2e2d6801050"
+    },
+    {
+      "path": "skills/design/anatomy/.github/assets/raptor-engine-firing.webp",
+      "source": "personal/anatomy",
+      "sourcePath": ".github/assets/raptor-engine-firing.webp",
+      "bytes": 37752,
+      "sha256": "c42a9eb6aacb506f7baf0fd91d4fbb04649999e9615f9847585daff595a62d55"
+    },
+    {
+      "path": "skills/design/anatomy/.github/assets/ripple-tank.webp",
+      "source": "personal/anatomy",
+      "sourcePath": ".github/assets/ripple-tank.webp",
+      "bytes": 34680,
+      "sha256": "1312c34386e18792d44c3d3e1939d22e14bc48ce67e4f48eb29c543e741f79c2"
+    },
+    {
+      "path": "skills/design/anatomy/.github/assets/turning-dial.webp",
+      "source": "personal/anatomy",
+      "sourcePath": ".github/assets/turning-dial.webp",
+      "bytes": 29958,
+      "sha256": "f77d1a97efc718d875ca3abfa0c0a0b64049797006e188f804383d0173281739"
+    },
+    {
+      "path": "skills/design/anatomy/.gitignore",
+      "source": "personal/anatomy",
+      "sourcePath": ".gitignore",
+      "bytes": 216,
+      "sha256": "7c5643678afca2968d59cefb246fdd0ab5233138e7d1a1667e1809909f8bd5ad"
+    },
+    {
+      "path": "skills/design/anatomy/agents/openai.yaml",
+      "source": "personal/anatomy",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 120,
+      "sha256": "254b17510460bc5151295b1e1e40b6a1aceeff60a0dda4e9594adcfa36819526"
+    },
+    {
+      "path": "skills/design/anatomy/CHANGELOG.md",
+      "source": "personal/anatomy",
+      "sourcePath": "CHANGELOG.md",
+      "bytes": 14983,
+      "sha256": "b0305b4561400a9caaa31de78d9ba434b4f1b908253fff8bc9dda30100d6287e"
+    },
+    {
+      "path": "skills/design/anatomy/CODE_OF_CONDUCT.md",
+      "source": "personal/anatomy",
+      "sourcePath": "CODE_OF_CONDUCT.md",
+      "bytes": 5673,
+      "sha256": "dd94a5c1483143876992d096247d6b5531fd7a1041728bee339b007fe15764e5"
+    },
+    {
+      "path": "skills/design/anatomy/CONTRIBUTING.md",
+      "source": "personal/anatomy",
+      "sourcePath": "CONTRIBUTING.md",
+      "bytes": 8949,
+      "sha256": "a62d35373c6eb6e65ac9c0550b5e213d25d82674969d0c0d985456e9e735c966"
+    },
+    {
+      "path": "skills/design/anatomy/evals/evals.json",
+      "source": "personal/anatomy",
+      "sourcePath": "evals/evals.json",
+      "bytes": 8226,
+      "sha256": "b79afa9daa10084c71bb18c3baafef403a929c1d707b2be4c636952ae1896dd4"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet-detailed-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet-detailed-a4.pdf",
+      "bytes": 2355870,
+      "sha256": "592a5cd875f386cfc2bdd6f4b7ae6b1bba17677d79a4ce9074b5cc28620b70a3"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet-drawing-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet-drawing-a4.pdf",
+      "bytes": 1849170,
+      "sha256": "233092454ca079083346c3287bab477fcb3f1fd4805ceae8a037bdf7d04b8658"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet-light.html",
+      "bytes": 1008995,
+      "sha256": "f54197aa4c3b7e5b00469266f38f79bc0d907f52bf572838eea2acaac89ddbc7"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet-poster-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet-poster-a4.pdf",
+      "bytes": 726591,
+      "sha256": "2d45bd3bdf863bd908d19cd2c1304bdbceed117a7a817098af4e751d88f376e8"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet.css",
+      "bytes": 3221,
+      "sha256": "a0ea7bce89a665ddd13f72daf31849c07d8b517b66a3d555543aa506b8933629"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/arcade-cabinet.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/arcade-cabinet.html",
+      "bytes": 1008994,
+      "sha256": "54dffaa73cca2169198de6db28bf4b370cff28bd3b5d4fb32078ae4fde80d0ab"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/build.mjs",
+      "bytes": 51665,
+      "sha256": "be649f9fed8f1841b96546577729096af63670ef7b83d4cec32716df3429a03d"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/live.js",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/live.js",
+      "bytes": 21286,
+      "sha256": "d9f02ea9193f3109501333bdfb4ab297a71457aaba431f05f5df667ea8c40c8f"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/parts.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/parts.mjs",
+      "bytes": 4296,
+      "sha256": "3ba74b8c55e72933b1e119e3d24c939f654b2c43d41ff26cf855f064cbc7d2a3"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/screen.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/screen.mjs",
+      "bytes": 6701,
+      "sha256": "8fbb8aebb1d657508979ec9b58a29281c71403396df1fcdc6f8f834fe9097be9"
+    },
+    {
+      "path": "skills/design/anatomy/examples/arcade-cabinet/sheet.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/arcade-cabinet/sheet.mjs",
+      "bytes": 5525,
+      "sha256": "b5f71ec5682e49c954ba344ee66a2f75d06f76fe7006e6a714c71cc0552eff81"
+    },
+    {
+      "path": "skills/design/anatomy/examples/desk-computer/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/desk-computer/build.mjs",
+      "bytes": 23023,
+      "sha256": "d378f9814acf75bc915921d4f2d83ed1eb4991a8b4298eb0de0e10383b2ff66d"
+    },
+    {
+      "path": "skills/design/anatomy/examples/desk-computer/desk-computer-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/desk-computer/desk-computer-light.html",
+      "bytes": 237394,
+      "sha256": "ce63c5bed81b76491a82f5e94d22e5f64744c87bc448fdad8726ae0c6ecd0b59"
+    },
+    {
+      "path": "skills/design/anatomy/examples/desk-computer/desk-computer.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/desk-computer/desk-computer.html",
+      "bytes": 237393,
+      "sha256": "94f04084c1ce997a88e60fc0b4d9c5b6dbe859b95ee0dd7a10603e648fced2bc"
+    },
+    {
+      "path": "skills/design/anatomy/examples/dial-indicator/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/dial-indicator/build.mjs",
+      "bytes": 14973,
+      "sha256": "e4eaa2324af7f2630650ca72e52a78d56159213a786e14fba8321344789f990d"
+    },
+    {
+      "path": "skills/design/anatomy/examples/dial-indicator/dial-indicator-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/dial-indicator/dial-indicator-light.html",
+      "bytes": 136489,
+      "sha256": "bc1810e340d916a25cc1749589b44096b7e41970f22fa7fce569bbefc0613093"
+    },
+    {
+      "path": "skills/design/anatomy/examples/dial-indicator/dial-indicator.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/dial-indicator/dial-indicator.html",
+      "bytes": 136488,
+      "sha256": "2ba95d49a5432a5aa764fca89af91ab91043531669609ed57b92bd50b51e5519"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/build.mjs",
+      "bytes": 16283,
+      "sha256": "830973d137441897f03f55d2f19ba0a5f9b22221e72bf5060809753ebfb02e45"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/push-button-detailed-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/push-button-detailed-a4.pdf",
+      "bytes": 956064,
+      "sha256": "694380d98939910affe24844a39bbd8e52527f07c1754ba0d184a9e4a029789a"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/push-button-drawing-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/push-button-drawing-a4.pdf",
+      "bytes": 696985,
+      "sha256": "0e2f2a3b1aeaa1ba52ef6a8cfd65762f6b3227f04cfb3a8143b6f9394602c308"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/push-button-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/push-button-light.html",
+      "bytes": 127449,
+      "sha256": "88b1a2a242d7674a23c802d3657257dda52c997ccbe7bdff4534d0dff5ad29bd"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/push-button-poster-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/push-button-poster-a4.pdf",
+      "bytes": 463972,
+      "sha256": "c757010ee2c207724557da3dd6c0d4e760b4033ed126490f4c2fd350a2b4e98b"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/push-button.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/push-button.html",
+      "bytes": 127448,
+      "sha256": "1408c226200c87cb36409e3c687ec4945fe9e4b9025ba0e91bcffce2dc1a2815"
+    },
+    {
+      "path": "skills/design/anatomy/examples/push-button/sheet.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/push-button/sheet.mjs",
+      "bytes": 4050,
+      "sha256": "be472b279a847016d4ea3ca4ab28365998e1f737248049248270a4d7471db828"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/build.mjs",
+      "bytes": 70875,
+      "sha256": "cf5dc0d679bee415fc36c74f2e67d4620e106011037dd3a0d44dcdc559084427"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/live.js",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/live.js",
+      "bytes": 30752,
+      "sha256": "03d801ef2b75e17a38ebc3d5cb9178747226ea8c2e0c527caafb9c72844d88d8"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor-engine-detailed-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor-engine-detailed-a4.pdf",
+      "bytes": 4350759,
+      "sha256": "8ea62e8fc0566dc54c54f3e58112cb7bf4d2a5ebb3666782d85bc4e8a3ef179e"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor-engine-drawing-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor-engine-drawing-a4.pdf",
+      "bytes": 2965335,
+      "sha256": "3a4de2fc7dd52dc9149dc9038996ce2da8b3dcce250be8bae42faeebb4cca698"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor-engine-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor-engine-light.html",
+      "bytes": 1611624,
+      "sha256": "48f64b954b93567f1a5ca87fa823c34ae9e81842fa5b95512deba6b22b37a537"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor-engine-poster-a4.pdf",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor-engine-poster-a4.pdf",
+      "bytes": 613368,
+      "sha256": "a3f3c40c5b9f916a0d457909d853f83e1aef61f2858f09632430a9065fe25756"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor-engine.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor-engine.html",
+      "bytes": 1611623,
+      "sha256": "cb2b7df8f24bf86fe870aa25598e348626af263332c553b90bd574dd029a257b"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/raptor.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/raptor.css",
+      "bytes": 6792,
+      "sha256": "f850575feeeacac8ef5d9d9c49359f4deaef848666c68a4dafa9727fe926cd6e"
+    },
+    {
+      "path": "skills/design/anatomy/examples/raptor-engine/sheet.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/raptor-engine/sheet.mjs",
+      "bytes": 6324,
+      "sha256": "20a125dc6db40c7e874e3c928e5e119ad4e998387b7e0bf62bb612d6d9815c48"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/build.mjs",
+      "bytes": 32062,
+      "sha256": "5a5b846bcd146630be3eafb73ebd04cfdd2101d05def15a877fff7188822b493"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/live.js",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/live.js",
+      "bytes": 21741,
+      "sha256": "5bff25143635ff13af50a7bee015289d8ada5a2f5b13c0cdb8a1516897f03944"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/model.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/model.mjs",
+      "bytes": 5004,
+      "sha256": "f6315aa53e80c0c69bf3c52baf0a1340ca4daacfae80245def02f357c2d33882"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/ripple-tank-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/ripple-tank-light.html",
+      "bytes": 505499,
+      "sha256": "15b5b7a1e738fb5e435e9c1dccea874f6d292962fb31943fdd4466c15b351b59"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/ripple-tank.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/ripple-tank.html",
+      "bytes": 505498,
+      "sha256": "7bd07bcc9784d9536bb9f00d6fa3440765edf65fe086687718229a0a31a5911e"
+    },
+    {
+      "path": "skills/design/anatomy/examples/ripple-tank/ripple.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/ripple-tank/ripple.css",
+      "bytes": 1675,
+      "sha256": "1bf7a778f0b50928adcd54e67c44aa2b12a6877b45f15a0b697d87ab7be0dd5c"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/art.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/art.tsx",
+      "bytes": 4491,
+      "sha256": "aecef8d6ee247e99d52717371a319283af8b1bbba2adfcdd4d012553d2963b38"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/drops.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/drops.ts",
+      "bytes": 19131,
+      "sha256": "9bec874c5e324d69a25cc9085ecf2c5d9c3c2e3bd1a8c667c45e048301b899d4"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/fan.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/fan.ts",
+      "bytes": 2715,
+      "sha256": "648c1d946e9512afcae60e077d2436926ca1ea94b02c944df8624419812077b1"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/figure.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/figure.tsx",
+      "bytes": 1078,
+      "sha256": "b9db1ef99bfac58d55d0506f05e0c178e5c9566c61cbf26826ea25cfaa57805f"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/geometry.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/geometry.ts",
+      "bytes": 10962,
+      "sha256": "faf7d6bf1b475daacd4751687d409d7a5c03a6c2bb216ae81beadce5a3cea99a"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/live.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/live.tsx",
+      "bytes": 11718,
+      "sha256": "e96fd47aa4ab250a6b2c6fe3c6c3c96d4bcf737dff7f084d4912f5d1ef195116"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/rig.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/rig.ts",
+      "bytes": 8160,
+      "sha256": "b19fc1637a1f4c411c23f34c7a48361f308402b15b11efc44fb6555e8f67ceea"
+    },
+    {
+      "path": "skills/design/anatomy/examples/spot-plate/spot-plate.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/spot-plate/spot-plate.css",
+      "bytes": 1518,
+      "sha256": "b31e4c8e02f4de0b77fe0a71718f59d7df2e3abc3d9772f802e00fc3d8a582bd"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/art.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/art.tsx",
+      "bytes": 7372,
+      "sha256": "a6b8c1094a9402380d9835ecedbcc677254686b7391027a20da10fc8bf24dae5"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/figure.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/figure.tsx",
+      "bytes": 850,
+      "sha256": "2dbaef167b9a6a96de74357fc57ae2a650159007852d3d4e8c471b8837e463a9"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/geometry.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/geometry.ts",
+      "bytes": 13085,
+      "sha256": "b8c275eb58b093a85c312f90dc5d79fd9d9a93ae266e42a8a6fa7f6f9aaeb571"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/live.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/live.tsx",
+      "bytes": 17463,
+      "sha256": "46a4c338a2805fc0078a20d6f4e12d9de20fc4145ec051ffce3964b164c5a7da"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/pose.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/pose.ts",
+      "bytes": 3894,
+      "sha256": "380e1d07afcaa3a4e2cd1b13556500f2b336e354fa1c369918b3173f0c9d0866"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/rig.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/rig.ts",
+      "bytes": 5604,
+      "sha256": "9672431d6982acaa7b6f28e88e1371443bd6a10fb906ff52fc7bdb0f5fd88b05"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/stretch.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/stretch.css",
+      "bytes": 1210,
+      "sha256": "dd15f4582b5fb9b228dc7e32ef57dbcba0129dad38b36e5707247eeb7a2abe8b"
+    },
+    {
+      "path": "skills/design/anatomy/examples/test-rig/view.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/test-rig/view.ts",
+      "bytes": 3116,
+      "sha256": "5465a3e122c2074f8de755b874c7bdb783b365e4140e3e741fc91a32cd69500c"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/build.mjs",
+      "bytes": 32098,
+      "sha256": "dcb1b2a1fec2c98c2cea401c6a5b1c7e6545da3b5ea08433cfd72a7f27a49248"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/dial.css",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/dial.css",
+      "bytes": 509,
+      "sha256": "769fc9596dcd2bbc46823d6e2816a3e584b52e0a6db359d93bedce16f354bedd"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/live.js",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/live.js",
+      "bytes": 12523,
+      "sha256": "e872f0d930ba583ce7c4c252a3767aa6b9f6cd1f97fe6dddb212653a0579b41f"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/stress.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/stress.mjs",
+      "bytes": 19414,
+      "sha256": "6d3aec19d8ce6daadffe15113da9415c2fe084c6407d1bb7fb4b5fec86330314"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/turning-dial-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/turning-dial-light.html",
+      "bytes": 673894,
+      "sha256": "7873a4873e4f1a204ca59691765915f155f44095c2c290730aa2b915b4c88c9e"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/turning-dial-verify-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/turning-dial-verify-light.html",
+      "bytes": 701752,
+      "sha256": "7516d25e04c8a2c7d3abc7bf19e78985cfca2a2f37e1de72740808a977346366"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/turning-dial.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/turning-dial.html",
+      "bytes": 673893,
+      "sha256": "e477d45029568c45966bf2e4ae2353265e065b90663877e8c21de5b6741e4e90"
+    },
+    {
+      "path": "skills/design/anatomy/examples/turning-dial/turning-stress-light.html",
+      "source": "personal/anatomy",
+      "sourcePath": "examples/turning-dial/turning-stress-light.html",
+      "bytes": 1228774,
+      "sha256": "e175e82f1bba087bb6031e375fb5da386f4f779e89e91a7864f7fc298b8b14e3"
+    },
+    {
+      "path": "skills/design/anatomy/kit/audit.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/audit.mjs",
+      "bytes": 92618,
+      "sha256": "74e605b5d549c1f31c8a1104db7560057105cf86809bf6ced00e4ac79194c8e2"
+    },
+    {
+      "path": "skills/design/anatomy/kit/canvas-painter.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/canvas-painter.mjs",
+      "bytes": 27535,
+      "sha256": "1918db10279c9d9df87d7df52c7ed8c2de8acd0bbce214c8f2115a39e7f955ac"
+    },
+    {
+      "path": "skills/design/anatomy/kit/gl-shared.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/gl-shared.mjs",
+      "bytes": 8863,
+      "sha256": "8c3773cf3e15844df332db3ba55af940186edb2227201e5839347ecc390c039c"
+    },
+    {
+      "path": "skills/design/anatomy/kit/gl.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/gl.mjs",
+      "bytes": 8763,
+      "sha256": "17a477411e0b9fcb8e84e718094eaefa6be2c0b7d6ce15ee03fe8e252944130a"
+    },
+    {
+      "path": "skills/design/anatomy/kit/iso-kit.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/iso-kit.mjs",
+      "bytes": 35175,
+      "sha256": "6d3ecc725d30c3b0346da309cf61dfa5a65017c23620bbd4093009d4fb104018"
+    },
+    {
+      "path": "skills/design/anatomy/kit/iso-kit.ts",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/iso-kit.ts",
+      "bytes": 38631,
+      "sha256": "e9fc988c61a11bfac1f097e62419915ea86b2130ab091f1b50c0e019c907e253"
+    },
+    {
+      "path": "skills/design/anatomy/kit/iso.css",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/iso.css",
+      "bytes": 7698,
+      "sha256": "ef19bac5a42ba9be42b56b2c1cf7fc7e21d332a8060765e9ca1d987b8ab23924"
+    },
+    {
+      "path": "skills/design/anatomy/kit/lathe.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/lathe.mjs",
+      "bytes": 48028,
+      "sha256": "a4e7e974b1a37e603ad2b76363b6f9815cc101dfff0ad277a5d4e8f1dc56fccb"
+    },
+    {
+      "path": "skills/design/anatomy/kit/pdf-button.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/pdf-button.mjs",
+      "bytes": 1314,
+      "sha256": "884de49c75f11c78a102b4b413006f36b087e0e3bc9f33dc462dc44430d69342"
+    },
+    {
+      "path": "skills/design/anatomy/kit/react/draw.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/react/draw.tsx",
+      "bytes": 6602,
+      "sha256": "d5389bd78aa3d5424a37b1ce6f635bd102eb86faf27d064b10957716278a631c"
+    },
+    {
+      "path": "skills/design/anatomy/kit/react/live.tsx",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/react/live.tsx",
+      "bytes": 4359,
+      "sha256": "6d01fa12bca4ec14d1b7d7d5331d18a997dd3ee131d59dd57f83b932a1705f42"
+    },
+    {
+      "path": "skills/design/anatomy/kit/tube.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/tube.mjs",
+      "bytes": 14230,
+      "sha256": "bcb3cc360f6d83e6a5753f4c464b4587ab7965028b05a5d58e285abce58667c9"
+    },
+    {
+      "path": "skills/design/anatomy/kit/turn-audit.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/turn-audit.mjs",
+      "bytes": 57356,
+      "sha256": "e4385f1a8a388c4544b49c6677ff8ab7048f7fcfa8cd5fe653d96a4a0df62843"
+    },
+    {
+      "path": "skills/design/anatomy/kit/turn-build.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/turn-build.mjs",
+      "bytes": 65975,
+      "sha256": "0c088efd9f22329d1b0c2190c95e5b5b43a2c46deae6ff047b3166ef643cfa83"
+    },
+    {
+      "path": "skills/design/anatomy/kit/turn-fixed.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/turn-fixed.mjs",
+      "bytes": 147055,
+      "sha256": "7429b46eb7673aefb6ed90adeaf130c1dafe8e32af038cbde24a04e693d13fc7"
+    },
+    {
+      "path": "skills/design/anatomy/kit/turn.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "kit/turn.mjs",
+      "bytes": 139815,
+      "sha256": "cb4b530b5e1750ba0e4fd2367d5f25e00195c0136672aa2ecd665c0622ffd1a2"
+    },
+    {
+      "path": "skills/design/anatomy/LICENSE",
+      "source": "personal/anatomy",
+      "sourcePath": "LICENSE",
+      "bytes": 1061,
+      "sha256": "87c078ab9d90a3044f359e6b563d4e6afea7aa060897cf4f21618687b3856796"
+    },
+    {
+      "path": "skills/design/anatomy/README.md",
+      "source": "personal/anatomy",
+      "sourcePath": "README.md",
+      "bytes": 26199,
+      "sha256": "a1bc269d3d1b75a230a2ae54cb43c63c19a0a3a067f6a7bb0baf5a7785e3de16"
+    },
+    {
+      "path": "skills/design/anatomy/references/3d.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/3d.md",
+      "bytes": 44644,
+      "sha256": "de58da5415b4c9fe7712b5b71e0868c4d36363d54e4e32d98a6b016363554536"
+    },
+    {
+      "path": "skills/design/anatomy/references/craft.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/craft.md",
+      "bytes": 50299,
+      "sha256": "38761fa9b81d66b30e50b05488501d4815830d3627f153d60f76ca783f598936"
+    },
+    {
+      "path": "skills/design/anatomy/references/kit.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/kit.md",
+      "bytes": 67873,
+      "sha256": "684672e069fdb52735efabc3f4310dedd840d0c8066a8dc7784be2b7e656be71"
+    },
+    {
+      "path": "skills/design/anatomy/references/motion.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/motion.md",
+      "bytes": 22611,
+      "sha256": "dda401ca1b4661a5f0b7c1e33dac6e7e4b8c13d51ca5d9312123a5c02dab320b"
+    },
+    {
+      "path": "skills/design/anatomy/references/print.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/print.md",
+      "bytes": 7043,
+      "sha256": "1b4146c35214f76bf8ddc1765b3d1540d9bdfceba0c641e7b93c33229265c0be"
+    },
+    {
+      "path": "skills/design/anatomy/references/publish.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/publish.md",
+      "bytes": 4113,
+      "sha256": "57790e740662bc8f2044ba5f0385598bad955d6a38dd2a47d56d644f21d8deb8"
+    },
+    {
+      "path": "skills/design/anatomy/references/react.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/react.md",
+      "bytes": 3614,
+      "sha256": "76b5cee6e0a7513e3c77a832e3f58b1343806597d469774e1749f141525801fd"
+    },
+    {
+      "path": "skills/design/anatomy/references/verify.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/verify.md",
+      "bytes": 43574,
+      "sha256": "fb81437fc5d75094a34432eb6f545644aa228e15173a27d08b3cace912033561"
+    },
+    {
+      "path": "skills/design/anatomy/references/walkthrough.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/walkthrough.md",
+      "bytes": 5276,
+      "sha256": "4d157e0169080a6ed44d5b06de0a5de2931baf3d0fac30283d2644dd66506dfa"
+    },
+    {
+      "path": "skills/design/anatomy/references/webgl.md",
+      "source": "personal/anatomy",
+      "sourcePath": "references/webgl.md",
+      "bytes": 61104,
+      "sha256": "fb4e2421c6a705d4ad849c8e516731ebc958bc5ff0855548ff58232b0aa01923"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-affine-bounds.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-affine-bounds.test.mjs",
+      "bytes": 4175,
+      "sha256": "038e0a879363c4b0d2c7146a62065b09f2973210114928d5005e9082219654d2"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-cache.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-cache.test.mjs",
+      "bytes": 1603,
+      "sha256": "00b49601c068897e94bf8309d652bb55595e541283c510bba34957c457edd57e"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-clearance-envelope.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-clearance-envelope.test.mjs",
+      "bytes": 2407,
+      "sha256": "ffa8321d25996ac165dd1fdb6473a903c1c6f03b86996b2fef6978203b8f2bd8"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-empty-clipping.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-empty-clipping.test.mjs",
+      "bytes": 3936,
+      "sha256": "a28384ccbf303acc32f7788753459a7338c94bc74ee5efe70762daa75a62c8cb"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-order-convergence.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-order-convergence.test.mjs",
+      "bytes": 2875,
+      "sha256": "9ad7b9a645d9e90a788e561484013b0fdefb1a8abd38fcb160f5d1a6464be278"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-path-origin.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-path-origin.test.mjs",
+      "bytes": 1594,
+      "sha256": "1e5917a4a3bc337aa4497e5717de47b198db8fc9538d5f10d40a788f5f821d37"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-profile.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-profile.test.mjs",
+      "bytes": 2171,
+      "sha256": "80179ae38afa6e58ed254a597daeee27240e85f87d1bbd0421def4e347ec37c0"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-projection.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-projection.test.mjs",
+      "bytes": 1934,
+      "sha256": "0cd790e0dfc64633019db3233b87fec823c6148037d9335e1c2b16ea1c722db6"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-slide-clearance.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-slide-clearance.test.mjs",
+      "bytes": 2875,
+      "sha256": "007f68aa5262eae40aceef00eec91e4d5be0164bd5fb9377680996164ff9ac19"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-svg-attributes.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-svg-attributes.test.mjs",
+      "bytes": 3484,
+      "sha256": "2d2a949639f90d6328eeea401f6b7f3a3dc1fcc17f1d46cbe2de208afc3c6533"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-taper.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-taper.test.mjs",
+      "bytes": 1267,
+      "sha256": "ea4415ef743efc4ba1393457c571cdfc2b91bfd5ea931ae32829926c80aed487"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/audit-tube-support.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/audit-tube-support.test.mjs",
+      "bytes": 2636,
+      "sha256": "2bbc676aee00f03394a1c9a0594dfb3aeecec6a40698db1c71b68377fd3b762f"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/capture-current-geometry.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/capture-current-geometry.test.mjs",
+      "bytes": 5109,
+      "sha256": "ad0c0555e693c8c9e2b14a3098b91acd04df6e7c45779615aaa86e81be452756"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/capture-selector.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/capture-selector.test.mjs",
+      "bytes": 7665,
+      "sha256": "046ce21a686e99c1a5a760f529b999cdca5b7f504961784bc087395b0b586eff"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/capture.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/capture.mjs",
+      "bytes": 15024,
+      "sha256": "12e901efe79df75073eeeaf5462ac989a8e2892279253d27f8ee114c54be43d3"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/capture.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/capture.test.mjs",
+      "bytes": 3224,
+      "sha256": "7d45da7f2862a45113fd677b511e3a3708161954615d5b7bf39e57f6e7b2bb6a"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/chrome-port.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/chrome-port.mjs",
+      "bytes": 1083,
+      "sha256": "6775d3d389d26f37a52be8358aa88d1dc0aded63cb24ae20a936505a192e5d9d"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/chrome-startup.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/chrome-startup.test.mjs",
+      "bytes": 1838,
+      "sha256": "bd3c0eb4b699ebfbfd4efa5920acf386f31876ed490aaee839886dd8ed4cf797"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/curve-density.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/curve-density.test.mjs",
+      "bytes": 4196,
+      "sha256": "5679ff6f139bfee47099cab2f475b041ddcb6813e812c67d13526679915831b6"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive-actions.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive-actions.test.mjs",
+      "bytes": 3061,
+      "sha256": "bf3e2525ae4abbf07d27565418757139a8b305dcef4c287e11ae3da96f2107d3"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive-async-until.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive-async-until.test.mjs",
+      "bytes": 2743,
+      "sha256": "86058cb8456c1c9c2822c7a3ece698e2dba40a1a01f2746668cfe2e2cb193435"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive-page-load.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive-page-load.test.mjs",
+      "bytes": 1318,
+      "sha256": "a19d8f9335b023100cce3704013ae8e73d06e9b447978ffef66ed1aa3b4e2733"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive-turn-controller.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive-turn-controller.test.mjs",
+      "bytes": 2702,
+      "sha256": "2b7deda0e9706208ae9c21cc2ada09d623eebee9e0dfc512503b8ddbeb4ddcac"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive.mjs",
+      "bytes": 23905,
+      "sha256": "49c22499827a2a5effb802513976bcb8b6dfced139bb4d677ff6e9edd2700eec"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/drive.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/drive.test.mjs",
+      "bytes": 3690,
+      "sha256": "c4f354f8c79e766858d913321fcb84786355e814ca2e096992a088b2181529f0"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/enter-key.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/enter-key.test.mjs",
+      "bytes": 2560,
+      "sha256": "2592318f2b41735e4ff8ed2edcbc3abee46d81f9184b02dd99c121d8900d3838"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/fidelity-cut.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/fidelity-cut.test.mjs",
+      "bytes": 4852,
+      "sha256": "ab6cf4423852a1c1d32c3cb87f7bfab9e796effd57883a717ff8836adb2ac6c6"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/fidelity-tube-coverage.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/fidelity-tube-coverage.test.mjs",
+      "bytes": 3223,
+      "sha256": "eef7300ea786d82268811cc4e4153c1de913bae17cec58bd4a28f64ea875c525"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/fingerprint.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/fingerprint.mjs",
+      "bytes": 1241,
+      "sha256": "1582728c6f70b340f8fdda28f287e6f8d45e291ab739ef9ff527a5374f7b1654"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/inline-kit.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/inline-kit.mjs",
+      "bytes": 648,
+      "sha256": "01e08df7c2556ce52a7e8ed9009a332036b209ab7e42389874af2a65fda6e9db"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/line-ends.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/line-ends.mjs",
+      "bytes": 16206,
+      "sha256": "da79cc624c5bda0cb8af8f864dbe53026e44ca2377dab3665076ad570d804f42"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines-arcs.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines-arcs.test.mjs",
+      "bytes": 2059,
+      "sha256": "ae915157d4bbdfe8e4af031c0e2e5f5f566c938ba7bb88884ae377489aff540e"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines-bezier.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines-bezier.test.mjs",
+      "bytes": 1769,
+      "sha256": "7a95169325fed35eecb0c7aefcb806a48bfd09eaba3df5461dc2e30c5d0695f4"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines-round.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines-round.test.mjs",
+      "bytes": 2458,
+      "sha256": "7a012c3eb010b7f8082ee49ce939d6f35f384d188d897e3fd3708682c5d3a657"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines-rounded-rect.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines-rounded-rect.test.mjs",
+      "bytes": 2527,
+      "sha256": "88d0a27b047895a00f5654f59d93c775fb8312a5c28be3b47b5e673d80efe5b6"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines.mjs",
+      "bytes": 1700,
+      "sha256": "b0ca73ab3a0d1cd4a28fda933496cbd7384ef315d821b5d2fffae1c704ce79cc"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/lines.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/lines.test.mjs",
+      "bytes": 1537,
+      "sha256": "82931231d33d977bcc44c54b05bdb7b78c4ddebc422848ab59539018dd43583a"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/navigation.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/navigation.test.mjs",
+      "bytes": 2255,
+      "sha256": "b9bd9d7360735e178b24e086e5c875e1703e3e0593e7ddff5f10fe0b4f0f7587"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/orbit-sampling.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/orbit-sampling.test.mjs",
+      "bytes": 2810,
+      "sha256": "ed6ce6b0dd32f6c7ab51a5a50ea2dd4b920858ff35d725bea22bee79e323b97a"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/print-sheet.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/print-sheet.mjs",
+      "bytes": 29023,
+      "sha256": "d2874dd7353a55b1a4aec87bd642fdeb8230a2aadeb33a16ed9cb5bae96d091c"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/print-sheet.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/print-sheet.test.mjs",
+      "bytes": 6734,
+      "sha256": "901148d898201be2df6f57961117d492e47df0a0cbcc4594cce718cc62952558"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/print.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/print.mjs",
+      "bytes": 14801,
+      "sha256": "eb3b2c6f45f10c9a66ddd9e7f89867b70c8dcb6a8200ac030028f16df306b6e8"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/publish.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/publish.mjs",
+      "bytes": 20276,
+      "sha256": "03400f14063e717a7f05d599d02fc47fd18ba60756f170d6e0ed5065fae1fdbe"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/publish.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/publish.test.mjs",
+      "bytes": 7780,
+      "sha256": "a183a233471852e188322c4de083a0e13a59ec0d036a4da8e1569fbe6449df99"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/react-dots-opacity.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/react-dots-opacity.test.mjs",
+      "bytes": 2817,
+      "sha256": "e7d2b5386f397efe4197b4607f2131170bf88dc52ccc3cfcfea2677f28d41aec"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/react-readout-first-write.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/react-readout-first-write.test.mjs",
+      "bytes": 3846,
+      "sha256": "088a2d29d67e9638f7e43e9b5204c027566934d38302c0ee5e406752f2a4780a"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/react-readout-target.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/react-readout-target.test.mjs",
+      "bytes": 4657,
+      "sha256": "1354dc4a3fc44063034bd586b7e0e1e589804c65e47ee522c5c553dbded9e05d"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/react-solid-seamless.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/react-solid-seamless.test.mjs",
+      "bytes": 2752,
+      "sha256": "f45927c14dd6023eec7109da5db10cddd46cd46b21f58675a6d4dc6ca12122b0"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/react-visibility-target.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/react-visibility-target.test.mjs",
+      "bytes": 3844,
+      "sha256": "78c630aa974d2fbd04cb096a95b528d64d3027e2a9666b85e9d7a50965160925"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/session.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/session.mjs",
+      "bytes": 4834,
+      "sha256": "8896ea1587a5a612a20db7a7a9310a53387d6eef640277834f7bac7e69109302"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/session.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/session.test.mjs",
+      "bytes": 2663,
+      "sha256": "200fe708d40646b5ee24451e561744ac281e1cf0bf2c75c233d340eeed304f79"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-audit-samples.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-audit-samples.test.mjs",
+      "bytes": 1370,
+      "sha256": "52eaa87e9cfea81c0b4b27ef35df9b1be7c28f823a9a12c1920b21272ff3f506"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-bench.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-bench.mjs",
+      "bytes": 3863,
+      "sha256": "d86cd53e3702fa92e22b4052ee9bf47da10fd0a71401fe477bd8da2fe30b1631"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-check.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-check.mjs",
+      "bytes": 38355,
+      "sha256": "c76f93ad3aad63006b4539dd420d671e4665ac148ba733d3cd50b2ffd4b5c5f2"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-convex-check.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-convex-check.test.mjs",
+      "bytes": 1875,
+      "sha256": "044c35b5942d98c392753818297e3643777d55244508c3718f415c33ec90bd8d"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-fidelity.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-fidelity.mjs",
+      "bytes": 20340,
+      "sha256": "d033fa1fcff2672db9a823d5155b531d190875a42e2812091cb6079b14d4bf20"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-group-reference.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-group-reference.test.mjs",
+      "bytes": 2174,
+      "sha256": "bfac2f910c80c7fcfba9e4861391552000a0f25414ae86576a9ef9ef46291412"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-rounded-polygon.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-rounded-polygon.test.mjs",
+      "bytes": 1533,
+      "sha256": "a6a7dec89a2864f68b559c64cb94731d697ef36221dc54ed100a539744f2ac04"
+    },
+    {
+      "path": "skills/design/anatomy/scripts/turn-split-owner.test.mjs",
+      "source": "personal/anatomy",
+      "sourcePath": "scripts/turn-split-owner.test.mjs",
+      "bytes": 3411,
+      "sha256": "829febf610ba09cdca651fbd86340f13932f241b4e3525a3d8566ac70d75a69d"
+    },
+    {
+      "path": "skills/design/anatomy/SECURITY.md",
+      "source": "personal/anatomy",
+      "sourcePath": "SECURITY.md",
+      "bytes": 1240,
+      "sha256": "c9bd6a03b51053be6321f88110f9589e73c1cb00aa81d9d1c2881e94073e9629"
+    },
+    {
+      "path": "skills/design/anatomy/SKILL.md",
+      "source": "personal/anatomy",
+      "sourcePath": "SKILL.md",
+      "bytes": 33589,
+      "sha256": "3423ada45a05033bb6e320dfc3b3ac832569969a5afb059bbfc9096c5cf0c71b"
+    },
+    {
+      "path": "skills/design/anatomy/tests/fixtures/react-dots-dark.png",
+      "source": "personal/anatomy",
+      "sourcePath": "tests/fixtures/react-dots-dark.png",
+      "bytes": 4032,
+      "sha256": "f2e7655868e8564d81d274464c618cb330a603459a5fe63bf0bd22992e9c396d"
+    },
+    {
+      "path": "skills/design/anatomy/tests/fixtures/react-dots-light.png",
+      "source": "personal/anatomy",
+      "sourcePath": "tests/fixtures/react-dots-light.png",
+      "bytes": 3848,
+      "sha256": "df72b8d04fd82bf1a1f63b29ea1676ead0570f9b36d55057d8b886087d869543"
+    },
+    {
+      "path": "skills/design/anatomy/tests/fixtures/react-solid-dark.png",
+      "source": "personal/anatomy",
+      "sourcePath": "tests/fixtures/react-solid-dark.png",
+      "bytes": 9416,
+      "sha256": "529b58a497268540c2d74b590691f65605ba5d1882566d0462ff984e7a9248e1"
+    },
+    {
+      "path": "skills/design/anatomy/tests/fixtures/react-solid-light.png",
+      "source": "personal/anatomy",
+      "sourcePath": "tests/fixtures/react-solid-light.png",
+      "bytes": 9847,
+      "sha256": "5b344ec9017d06267531b8d01ad3b88062fb8003cd77ad90ecff37319c8dd085"
+    },
+    {
+      "path": "skills/design/design/agents/openai.yaml",
+      "source": "personal/design",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 282,
+      "sha256": "9fdaa6fcc3eb5fac227e5622e9c4a8cf1d02f37a3edefafb5bdd8910e3240705"
+    },
+    {
+      "path": "skills/design/design/CONNECTORS.md",
+      "source": "personal/design",
+      "sourcePath": "CONNECTORS.md",
+      "bytes": 3027,
+      "sha256": "d65a20db0b032de499212e7ed3f37b5f933c5293041239bfc6d67ad1972e5843"
+    },
+    {
+      "path": "skills/design/design/EVALS.md",
+      "source": "personal/design",
+      "sourcePath": "EVALS.md",
+      "bytes": 11362,
+      "sha256": "a547b5642a816c4279b77790f03b38a3d8a977927cec8bebee438fdcb1ff75fb"
+    },
+    {
+      "path": "skills/design/design/evals/form-recovery.html",
+      "source": "personal/design",
+      "sourcePath": "evals/form-recovery.html",
+      "bytes": 3246,
+      "sha256": "c93d5df24c908a64199f0fc9ed0592deb258dbaf67b5de3fc521b371d965cde3"
+    },
+    {
+      "path": "skills/design/design/evals/poster-crop.html",
+      "source": "personal/design",
+      "sourcePath": "evals/poster-crop.html",
+      "bytes": 9990,
+      "sha256": "cde01386db5da5286554ae5aa2a89bb7f450dce9a44e9ef0162d3072666e0661"
+    },
+    {
+      "path": "skills/design/design/evals/radio-tuning.mp4",
+      "source": "personal/design",
+      "sourcePath": "evals/radio-tuning.mp4",
+      "bytes": 2167858,
+      "sha256": "677b94879f5a92414e6af23a03e6de6fa4149f51fcb7e63079c97508a82f0f09"
+    },
+    {
+      "path": "skills/design/design/evals/sound-archive-directions.html",
+      "source": "personal/design",
+      "sourcePath": "evals/sound-archive-directions.html",
+      "bytes": 15796,
+      "sha256": "50554a50ad863751a9cb8aa8f187db1ec2bd18ebcaedfb057b4a99a7815d9a46"
+    },
+    {
+      "path": "skills/design/design/evals/water-level-lesson.html",
+      "source": "personal/design",
+      "sourcePath": "evals/water-level-lesson.html",
+      "bytes": 11465,
+      "sha256": "2050ae73d0e2af6ff603e83477b4a0b9441a95f0f5d9d802fe3d0a165e3c2e2a"
+    },
+    {
+      "path": "skills/design/design/modules/art-direction.md",
+      "source": "personal/design",
+      "sourcePath": "modules/art-direction.md",
+      "bytes": 3384,
+      "sha256": "f5ce0d6ad046a11fdb6129d1542e803c47dd0d9331b8a3f26158dfc5eddbcd04"
+    },
+    {
+      "path": "skills/design/design/modules/claude-creative-methods.md",
+      "source": "personal/design",
+      "sourcePath": "modules/claude-creative-methods.md",
+      "bytes": 10012,
+      "sha256": "f79b9d769a47112833bc44c29976570eeb65102200c4fc55359822409c627a96"
+    },
+    {
+      "path": "skills/design/design/modules/courseware.md",
+      "source": "personal/design",
+      "sourcePath": "modules/courseware.md",
+      "bytes": 4298,
+      "sha256": "2c22db0fa6b5ba7aa061df1090aa294c59962c2242373fc20c4c32542d7b7a64"
+    },
+    {
+      "path": "skills/design/design/modules/design-critique.md",
+      "source": "personal/design",
+      "sourcePath": "modules/design-critique.md",
+      "bytes": 6086,
+      "sha256": "e1f10c500b647174c447621dcaabd1fa81a81411aad01a18bc8e4added4d480a"
+    },
+    {
+      "path": "skills/design/design/modules/design-system.md",
+      "source": "personal/design",
+      "sourcePath": "modules/design-system.md",
+      "bytes": 7642,
+      "sha256": "f44db4c1493b931f814ab95bb2ef690ff36f3a38b98844299c20062e08909def"
+    },
+    {
+      "path": "skills/design/design/modules/design-tools.md",
+      "source": "personal/design",
+      "sourcePath": "modules/design-tools.md",
+      "bytes": 11077,
+      "sha256": "9bfd559ce7969e4a84abff61981eea2d47b608e90510c85f5ba792b4234cb1a8"
+    },
+    {
+      "path": "skills/design/design/modules/game-ui.md",
+      "source": "personal/design",
+      "sourcePath": "modules/game-ui.md",
+      "bytes": 4280,
+      "sha256": "ffa448bf4dd6d479ea142fb54d6e06b0d6113f99861271551422e643bac32728"
+    },
+    {
+      "path": "skills/design/design/modules/image-direction.md",
+      "source": "personal/design",
+      "sourcePath": "modules/image-direction.md",
+      "bytes": 4073,
+      "sha256": "506bf41c0bf2093cc9ad8acd0693c6903583d135c9d531627ccdb81f3a689ebb"
+    },
+    {
+      "path": "skills/design/design/modules/interaction.md",
+      "source": "personal/design",
+      "sourcePath": "modules/interaction.md",
+      "bytes": 5385,
+      "sha256": "400fa42e9efa308fd8b7c87dc825ad92ea238b518b48891b2bb119aaf3a36bfd"
+    },
+    {
+      "path": "skills/design/design/modules/mobile-app.md",
+      "source": "personal/design",
+      "sourcePath": "modules/mobile-app.md",
+      "bytes": 4407,
+      "sha256": "654264d582d0f89e2a1c020453b94115db4a02df66d9f60dfb13d8cd5a249c35"
+    },
+    {
+      "path": "skills/design/design/modules/video.md",
+      "source": "personal/design",
+      "sourcePath": "modules/video.md",
+      "bytes": 4864,
+      "sha256": "8342a59bef1fa58d71096ff237882f1ba4dca582bf59c91aefe9fa4144d9fa10"
+    },
+    {
+      "path": "skills/design/design/modules/visual-identity.md",
+      "source": "personal/design",
+      "sourcePath": "modules/visual-identity.md",
+      "bytes": 4264,
+      "sha256": "bc364ebfbf85191de7f8bd7c2269e77cd9a6ad32d3ad3e99e7daac2850d40582"
+    },
+    {
+      "path": "skills/design/design/modules/web-ui.md",
+      "source": "personal/design",
+      "sourcePath": "modules/web-ui.md",
+      "bytes": 4526,
+      "sha256": "4afe62c39cde24a3818c357ed05bfb327f8775d392878c9d0f3370907882c9a5"
+    },
+    {
+      "path": "skills/design/design/scripts/check_pack.py",
+      "source": "personal/design",
+      "sourcePath": "scripts/check_pack.py",
+      "bytes": 2983,
+      "sha256": "eabd642588893cd62d4b0a879d023088921413af35ad851bdaef29596f5d006f"
+    },
+    {
+      "path": "skills/design/design/SKILL.md",
+      "source": "personal/design",
+      "sourcePath": "SKILL.md",
+      "bytes": 7395,
+      "sha256": "54870ededd392b1ebf7023d5c3a7098a9ac5862e976b1de3756c84a2cf6a67a7"
+    },
+    {
+      "path": "skills/design/design/SOURCES.md",
+      "source": "personal/design",
+      "sourcePath": "SOURCES.md",
+      "bytes": 10115,
+      "sha256": "e17a915bd0681b9a7917db91594b8e67dc4ccff6486b52de6cb27873731f221d"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/algorithmic-art/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/algorithmic-art/LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/algorithmic-art/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/algorithmic-art/ORIGINAL.md",
+      "bytes": 19769,
+      "sha256": "3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/brand-guidelines/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/brand-guidelines/LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/brand-guidelines/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/brand-guidelines/ORIGINAL.md",
+      "bytes": 2235,
+      "sha256": "1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/ArsenalSC-OFL.txt",
+      "bytes": 4373,
+      "sha256": "8ddd61b18ba2c0d0dbe4a691cf5f1a0673f473d02fa0546e67ee88c006aeff6e"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/BigShoulders-OFL.txt",
+      "bytes": 4397,
+      "sha256": "fbc746aabf0eb1847dfd92e2efc4596d79fa897d60b8e64062a22f585508fb3f"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Boldonse-OFL.txt",
+      "bytes": 4390,
+      "sha256": "45cc82ab4032273c0924025ffcf8f0665a68e1a5955e3f7247e5daf1deeb1326"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/BricolageGrotesque-OFL.txt",
+      "bytes": 4403,
+      "sha256": "0e4f4eb8534bc66a76aca13dd19c1f9731b2008866b29ccff182b764649df9b4"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/CrimsonPro-OFL.txt",
+      "bytes": 4394,
+      "sha256": "35680d14547b6748b6f362a052a46d22764ce5eccf96e18b74f567bb2ee58114"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/DMMono-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/DMMono-OFL.txt",
+      "bytes": 4392,
+      "sha256": "bfe7842fcb88323e2981e24710c25202677385a8c75fb6a87217b275a0247ae3"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/EricaOne-OFL.txt",
+      "bytes": 4410,
+      "sha256": "e0de629968b52255548d5fafcf30b24ff9edae0eda362380755a75816404d0fa"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/GeistMono-OFL.txt",
+      "bytes": 4388,
+      "sha256": "6a873c900f584109b13ae0aaf81d6e3cf0a68751a216b03f7b6c68d547057bb4"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Gloock-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Gloock-OFL.txt",
+      "bytes": 4381,
+      "sha256": "c0a3f3125ac491ef3d1f09f401be4834c646562f647e44f2bcbc49f0466c656d"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/IBMPlexMono-OFL.txt",
+      "bytes": 4363,
+      "sha256": "5294ce778857e1eb02e830b6ab06435537d38f43055327e73d03a2d4d57d5123"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/InstrumentSans-OFL.txt",
+      "bytes": 4403,
+      "sha256": "bf4dc6d13a8cccd4807133c77a1ee9619a16b92cb23322258725ab6731c2f6e5"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Italiana-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Italiana-OFL.txt",
+      "bytes": 4394,
+      "sha256": "8373b11312ace78c4cec2e8f9f6aa9f2330601107dac7bcf899c6f2dbd40c5a5"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/JetBrainsMono-OFL.txt",
+      "bytes": 4399,
+      "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Jura-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Jura-OFL.txt",
+      "bytes": 4380,
+      "sha256": "eaf9bdb675f6d87e5feb88199ab3ea581d3bd2082f426e384fa9c394576d7260"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/LibreBaskerville-OFL.txt",
+      "bytes": 4449,
+      "sha256": "55959eef5b0c3b2e3c1c7631b8ff0f9447d75de20f29cfa7db5bcfb026763343"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Lora-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Lora-OFL.txt",
+      "bytes": 4423,
+      "sha256": "62e37a82d3f1ef2a70712885fa8b3144b65fd144d8e748d6196b690a354d792c"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/NationalPark-OFL.txt",
+      "bytes": 4399,
+      "sha256": "81c6c71d83b5b45d7344f96df12bb4a2477a5b092a9144757ee1d0f50f855175"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/NothingYouCouldDo-OFL.txt",
+      "bytes": 4363,
+      "sha256": "7c2a6970584ddad04919816163746f83b378078015899b18468b40f05e9ce128"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Outfit-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Outfit-OFL.txt",
+      "bytes": 4389,
+      "sha256": "1945b62cd76da9a3051a1660dde72afaa64ffc2666d30e7a78356d651653ba2f"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/PixelifySans-OFL.txt",
+      "bytes": 4395,
+      "sha256": "7f54d1d9f1ae1ba9f2722f978145f90324fea34ca3c2304b3a29cfa96ac6037e"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/PoiretOne-OFL.txt",
+      "bytes": 4366,
+      "sha256": "2eaf541f7eb8b512e4c757a5212060abf5b6edfef230e9d7640bf736b315c33a"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/RedHatMono-OFL.txt",
+      "bytes": 4394,
+      "sha256": "435fbfb7e66988b2a06686a4cb966faec733f35d8fe100a1601573c27f3e0bb8"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Silkscreen-OFL.txt",
+      "bytes": 4394,
+      "sha256": "6b849745119bbe85ec01fd080c9cd50234da9f52ac6e48b55d1a424a0c4d7ca9"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/SmoochSans-OFL.txt",
+      "bytes": 4396,
+      "sha256": "74c9c4eb88e891483e1b7bc54780b452cbf4f4df66d4e71881d7569aa2130749"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/Tektur-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/Tektur-OFL.txt",
+      "bytes": 4385,
+      "sha256": "3f1466cb5438f31782eeb6e895f3a655bc4d090e24263e331f555357d1cb734e"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/WorkSans-OFL.txt",
+      "bytes": 4397,
+      "sha256": "ace8c22a3326318b54e67c3691857929634205533f454a70ef5a3473ddb2e2ba"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/canvas-fonts/YoungSerif-OFL.txt",
+      "bytes": 4398,
+      "sha256": "cdcb8039606b40a027a6d24586ec62d5fe29c701343d82a048c829cb28a3dd28"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/canvas-design/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/canvas-design/ORIGINAL.md",
+      "bytes": 11939,
+      "sha256": "a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/frontend-design/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/frontend-design/LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/frontend-design/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/frontend-design/ORIGINAL.md",
+      "bytes": 9390,
+      "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/SNAPSHOT.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/SNAPSHOT.md",
+      "bytes": 17514,
+      "sha256": "c10646caca0b39258b8094536634a4bac83dc2f383d69c6a93eaea3bf9d55574"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/theme-factory/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/theme-factory/LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/theme-factory/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/theme-factory/ORIGINAL.md",
+      "bytes": 3124,
+      "sha256": "c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/THIRD_PARTY_NOTICES.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/THIRD_PARTY_NOTICES.md",
+      "bytes": 46162,
+      "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/webapp-testing/LICENSE.txt",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/webapp-testing/LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic-creative/webapp-testing/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic-creative/webapp-testing/ORIGINAL.md",
+      "bytes": 3913,
+      "sha256": "51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/CONNECTORS.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/CONNECTORS.md",
+      "bytes": 1139,
+      "sha256": "242e232bb37b2bd5778d2e88db7edb53a6100819a8f037d786a3e1a55b4d141f"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/accessibility-review/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/accessibility-review/ORIGINAL.md",
+      "bytes": 4278,
+      "sha256": "ef42982af0d51238dda2ab16d08626712891bdd41864876c32d1e7b13fb3124f"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/design-critique/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/design-critique/ORIGINAL.md",
+      "bytes": 3923,
+      "sha256": "3a4f260eb9f60b431782bf6d90f22afb480c0c67860267a032df58a3e1bd19cd"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/design-handoff/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/design-handoff/ORIGINAL.md",
+      "bytes": 3953,
+      "sha256": "38f1efc807928030654218443ad07f6a37ac82de6b4d627a03113a3568d787b7"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/design-system/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/design-system/ORIGINAL.md",
+      "bytes": 5600,
+      "sha256": "fb31bd0144c43955106f01927126ae9fd2d4148be44c8d5887b3391f40c31445"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/research-synthesis/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/research-synthesis/ORIGINAL.md",
+      "bytes": 3014,
+      "sha256": "40048615dc81fc8b9b06104769498214d61a35ae4518a0995a12bbbd0ab945a1"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/user-research/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/user-research/ORIGINAL.md",
+      "bytes": 1751,
+      "sha256": "fa18fc13d0f44aa869102962ef9466417ade726d659465195a40fbcf08cee156"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/design/skills/ux-copy/ORIGINAL.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/design/skills/ux-copy/ORIGINAL.md",
+      "bytes": 3436,
+      "sha256": "d46a00a62ec637e9ca9d5f7823ea3e0a4ec26dffc53bb5035f59b48ebfcdcde7"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/LICENSE",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/LICENSE",
+      "bytes": 11607,
+      "sha256": "a6946284993aeec75c7d75906064b66210c46051e562077efb30eb6dcfe72e26"
+    },
+    {
+      "path": "skills/design/design/upstream/anthropic/SNAPSHOT.md",
+      "source": "personal/design",
+      "sourcePath": "upstream/anthropic/SNAPSHOT.md",
+      "bytes": 2308,
+      "sha256": "92b6c1b6f0878b5933271130c7c4dd08fc15a93cd73b82caa217ce149ba51759"
+    },
+    {
+      "path": "skills/engineering/grilling/agents/openai.yaml",
+      "source": "personal/grilling",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 113,
+      "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+    },
+    {
+      "path": "skills/engineering/grilling/LICENSE",
+      "source": "personal/grilling",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1068,
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    {
+      "path": "skills/engineering/grilling/SKILL.md",
+      "source": "personal/grilling",
+      "sourcePath": "SKILL.md",
+      "bytes": 2049,
+      "sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15"
+    },
+    {
+      "path": "skills/media/personal-music-producer/agents/openai.yaml",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 319,
+      "sha256": "1951fafd14ffc1b849cae6419503f580210d7a18bb6ab8051640901ff5f159c3"
+    },
+    {
+      "path": "skills/media/personal-music-producer/assets/pizz-108x144.wav",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "assets/pizz-108x144.wav",
+      "bytes": 1920044,
+      "sha256": "4b136189e1b4161adbd533b811b1af72fe0cf69047424ca3c5aa63eba66dbf6e"
+    },
+    {
+      "path": "skills/media/personal-music-producer/assets/save-me-some-ab.mid",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "assets/save-me-some-ab.mid",
+      "bytes": 1708,
+      "sha256": "e8641f0477a98a0f94c3544c2cb88633458d9c0ad21ba9121546598e7fb40a45"
+    },
+    {
+      "path": "skills/media/personal-music-producer/assets/save-me-some-ab.wav",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "assets/save-me-some-ab.wav",
+      "bytes": 4281920,
+      "sha256": "0cef6f1ac1f6ccf60f56dd4de6a2f5473ab6309aac3ef31db60ccd6ceaf6eab2"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/album.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/album.md",
+      "bytes": 4502,
+      "sha256": "ff5fc739b51348a477a1d8a3ab4aaa37a278dfd6e3b231f0f844a9fb28420777"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/picture.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/picture.md",
+      "bytes": 2623,
+      "sha256": "c7bb58222c7ed14a05f79313ba1cd41ceec1f91e2f5f671eeff3ca58ebc277f5"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/session.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/session.md",
+      "bytes": 4706,
+      "sha256": "5986bcf9bea82bbaccdb738198754ceb2556b5ba8b1a8fadbea8ea8b23844f50"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/songcraft.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/songcraft.md",
+      "bytes": 3686,
+      "sha256": "a264899dc363254be3f170cee5f1e6820a4848eabde0b49003ca5bde48211e9c"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/studio-sources.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/studio-sources.md",
+      "bytes": 5867,
+      "sha256": "348b81f39bba34258f67a54276112c32a6418d79ab263aa7ba98c97307f0c30c"
+    },
+    {
+      "path": "skills/media/personal-music-producer/references/taste.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "references/taste.md",
+      "bytes": 3640,
+      "sha256": "6dcfa3dfb4b4eec6351927c4ff2fc04b0c1556f46d43ff30e050ec0370e3566d"
+    },
+    {
+      "path": "skills/media/personal-music-producer/scripts/audition_ab.py",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "scripts/audition_ab.py",
+      "bytes": 6457,
+      "sha256": "ab8f4c5c8a5014f100ef2df5057064f9fdc53732316f7fb78abeb122136935e4"
+    },
+    {
+      "path": "skills/media/personal-music-producer/SKILL.md",
+      "source": "personal/personal-music-producer",
+      "sourcePath": "SKILL.md",
+      "bytes": 2680,
+      "sha256": "40a5607dfa45567ece3fd3f5e9d458f0917fbde57e51bb97588aedb598e3a541"
+    },
+    {
+      "path": "skills/productivity/habits/agents/openai.yaml",
+      "source": "personal/habits",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 327,
+      "sha256": "8b01c6a24333d114d1be598635ea87883f9d623558c9001d726a3a3237f48098"
+    },
+    {
+      "path": "skills/productivity/habits/references/evolution.md",
+      "source": "personal/habits",
+      "sourcePath": "references/evolution.md",
+      "bytes": 2777,
+      "sha256": "4d6b1befd830df977507c0eada12f5350bd80d52af56de0bdfee039c825704ea"
+    },
+    {
+      "path": "skills/productivity/habits/references/film.md",
+      "source": "personal/habits",
+      "sourcePath": "references/film.md",
+      "bytes": 1559,
+      "sha256": "3d6809a677f894eb65a949c05deaae27962ca48d7a8c49fb6eb3b1257a351e8a"
+    },
+    {
+      "path": "skills/productivity/habits/references/games-and-stories.md",
+      "source": "personal/habits",
+      "sourcePath": "references/games-and-stories.md",
+      "bytes": 5086,
+      "sha256": "35f828a48140fadf5f40b5469565bc710efdf22e5259129c5ee77235aee2f582"
+    },
+    {
+      "path": "skills/productivity/habits/references/judgment-and-collaboration.md",
+      "source": "personal/habits",
+      "sourcePath": "references/judgment-and-collaboration.md",
+      "bytes": 11058,
+      "sha256": "44d1670a2251f9e608962cac26ecd150bd1a44387520acbb99574c8f03d3cace"
+    },
+    {
+      "path": "skills/productivity/habits/references/music.md",
+      "source": "personal/habits",
+      "sourcePath": "references/music.md",
+      "bytes": 1746,
+      "sha256": "98072fdd4533573fcd8fb159adb92ed62e5d0946019b6cf146d442d52e6a624c"
+    },
+    {
+      "path": "skills/productivity/habits/references/research-and-writing.md",
+      "source": "personal/habits",
+      "sourcePath": "references/research-and-writing.md",
+      "bytes": 3214,
+      "sha256": "51becacd9d3e170cc44c1151896e9b9bcf7d8731583419d08eeb576a89134ec6"
+    },
+    {
+      "path": "skills/productivity/habits/references/teaching.md",
+      "source": "personal/habits",
+      "sourcePath": "references/teaching.md",
+      "bytes": 4088,
+      "sha256": "a1d1ab0c51f3a257ecc647646c4e3da88f7eafdd4a7d719de7bc2ecdfea58863"
+    },
+    {
+      "path": "skills/productivity/habits/references/visual-design.md",
+      "source": "personal/habits",
+      "sourcePath": "references/visual-design.md",
+      "bytes": 4979,
+      "sha256": "ef15c259018ed85d3f96c2b0ec39d8be2cb07e97a461827187e5244e82c4b1ca"
+    },
+    {
+      "path": "skills/productivity/habits/references/voice.md",
+      "source": "personal/habits",
+      "sourcePath": "references/voice.md",
+      "bytes": 3450,
+      "sha256": "cd4213a81fed1cad803683baf736b5f5258ba418d6197691cbd77d554dd6904f"
+    },
+    {
+      "path": "skills/productivity/habits/SKILL.md",
+      "source": "personal/habits",
+      "sourcePath": "SKILL.md",
+      "bytes": 5576,
+      "sha256": "033a8e96ce916ee38ab8561ed6dfec5f8b3c1d9c5f84b2eab2b7723366b0ba61"
+    },
+    {
+      "path": "skills/research/citation-management/assets/bibtex_template.bib",
+      "source": "personal/citation-management",
+      "sourcePath": "assets/bibtex_template.bib",
+      "bytes": 9305,
+      "sha256": "08e21647fa68cad1aa1658264798c7d24775ba89bfbd2723ea6bfe4b562e2be1"
+    },
+    {
+      "path": "skills/research/citation-management/assets/citation_checklist.md",
+      "source": "personal/citation-management",
+      "sourcePath": "assets/citation_checklist.md",
+      "bytes": 10434,
+      "sha256": "ce7317f2983f8b7fd02949aad726ebd6188319c7e57c929fffe689d5ae18ce36"
+    },
+    {
+      "path": "skills/research/citation-management/LICENSE",
+      "source": "personal/citation-management",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/citation-management/references/api_contracts.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/api_contracts.md",
+      "bytes": 6712,
+      "sha256": "3e82a14f77133a215831d2627b65c93199589782f6907fc42af3c75f2ab3c5a8"
+    },
+    {
+      "path": "skills/research/citation-management/references/best_practices.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/best_practices.md",
+      "bytes": 2723,
+      "sha256": "df90d19c8f639590a6a430a889160b478dce61f4a5c0a5a36df5ab1be749b6b1"
+    },
+    {
+      "path": "skills/research/citation-management/references/bibtex_formatting.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/bibtex_formatting.md",
+      "bytes": 19394,
+      "sha256": "6337a8d2b87de96bf0f72c076feb0fc5d61ed9c342d9c8f19b3633efbfec6fed"
+    },
+    {
+      "path": "skills/research/citation-management/references/citation_validation.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/citation_validation.md",
+      "bytes": 18996,
+      "sha256": "f235f82e02db282f0abdd23fd8d2973d870d427d355979e869f736259ba95774"
+    },
+    {
+      "path": "skills/research/citation-management/references/core_workflow.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/core_workflow.md",
+      "bytes": 20986,
+      "sha256": "19e8b52c43f5822163c79904236016616dc4515d21a01d29073d968c9251af8d"
+    },
+    {
+      "path": "skills/research/citation-management/references/example_workflows.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/example_workflows.md",
+      "bytes": 3382,
+      "sha256": "01c0a15e08e8115e10a07623f63565d119812fd2bb68c669eac413db2f9cd482"
+    },
+    {
+      "path": "skills/research/citation-management/references/google_scholar_search.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/google_scholar_search.md",
+      "bytes": 17993,
+      "sha256": "5b705ec8d6276ef83b819b737ed10bd991815ccb413de27e046b7bfdf4da8399"
+    },
+    {
+      "path": "skills/research/citation-management/references/metadata_extraction.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/metadata_extraction.md",
+      "bytes": 21419,
+      "sha256": "68c27886aff0d4efbf3a6f7e0a318dedd706d4cfd0f55dd859466de36ed78d46"
+    },
+    {
+      "path": "skills/research/citation-management/references/pubmed_search.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/pubmed_search.md",
+      "bytes": 19233,
+      "sha256": "fab82cda700a0dfc6dccc9465c9cc60b9df68cb58d0bec9abe7b2d8748a49cd1"
+    },
+    {
+      "path": "skills/research/citation-management/references/script_reference.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/script_reference.md",
+      "bytes": 7536,
+      "sha256": "bd23683cb3a7edb932fc5a13bb9215969a834a778a8765eea82553bf1b8b3417"
+    },
+    {
+      "path": "skills/research/citation-management/references/search_strategies.md",
+      "source": "personal/citation-management",
+      "sourcePath": "references/search_strategies.md",
+      "bytes": 2727,
+      "sha256": "776c0dd1cbaf0432004ae80273640ff324b570401c569413c674829436385c85"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/_common.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/_common.py",
+      "bytes": 10912,
+      "sha256": "87540160163671b972c2fccb4d0a42db3cca2603c664d26d5da3ca5dbc7dfdd2"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/doi_to_bibtex.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/doi_to_bibtex.py",
+      "bytes": 6783,
+      "sha256": "1b7d1ab2e8bf9bcf5a7d49bf45496e0f8b7d8e0d0cda8efd8fce4e527082dc4b"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/extract_metadata.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/extract_metadata.py",
+      "bytes": 29650,
+      "sha256": "bebc7835b5e659cdeee0087980e881635894330bac5eda4ce01f490fd41df781"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/format_bibtex.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/format_bibtex.py",
+      "bytes": 11075,
+      "sha256": "cc74fdc4d5819df8db3999e59f96469cebfb353ecf406a49a5a0fc60896707cb"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/search_google_scholar.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/search_google_scholar.py",
+      "bytes": 8746,
+      "sha256": "05cfd67aea6475029d017f1b4ff68e7ba727e1fa9b52f1e614c80287940b4985"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/search_openalex.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/search_openalex.py",
+      "bytes": 12055,
+      "sha256": "538b2f086625fd1e9a2cb2fe8bd46ee852d888f17d2d1e889b8f50592594f693"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/search_pubmed.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/search_pubmed.py",
+      "bytes": 14912,
+      "sha256": "4543b74bf773747bae47a2bbb18acf2a4a050071119d88d1711db6049d157116"
+    },
+    {
+      "path": "skills/research/citation-management/scripts/validate_citations.py",
+      "source": "personal/citation-management",
+      "sourcePath": "scripts/validate_citations.py",
+      "bytes": 28361,
+      "sha256": "a08e8e0774287e9aca2bd87c3a66cd3dfc751018eafb6cdee37987e3f416d2b5"
+    },
+    {
+      "path": "skills/research/citation-management/SKILL.md",
+      "source": "personal/citation-management",
+      "sourcePath": "SKILL.md",
+      "bytes": 16630,
+      "sha256": "dc79fe1e8438dcf598040615d5323360c6a7ed0b868fc3ffc82512c871a1e3ff"
+    },
+    {
+      "path": "skills/research/literature-review/assets/review_template.md",
+      "source": "personal/literature-review",
+      "sourcePath": "assets/review_template.md",
+      "bytes": 13769,
+      "sha256": "08671516976d01a7004f8ae7c944a50c253877504720c15d5fa24eed90889819"
+    },
+    {
+      "path": "skills/research/literature-review/LICENSE",
+      "source": "personal/literature-review",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/literature-review/references/citation_styles.md",
+      "source": "personal/literature-review",
+      "sourcePath": "references/citation_styles.md",
+      "bytes": 7627,
+      "sha256": "2a50e43b18c2fff781e04406deb66186ba8f91ed28af32004aba63c63dcc1789"
+    },
+    {
+      "path": "skills/research/literature-review/references/core_workflow.md",
+      "source": "personal/literature-review",
+      "sourcePath": "references/core_workflow.md",
+      "bytes": 11876,
+      "sha256": "4d63f1087c98efeec7c7bf622bed6e0456a9c7c3defe584995917f2de6f2c601"
+    },
+    {
+      "path": "skills/research/literature-review/references/database_strategies.md",
+      "source": "personal/literature-review",
+      "sourcePath": "references/database_strategies.md",
+      "bytes": 10431,
+      "sha256": "24b56cd88128a9016520ed6b5e2abb79e19dc9b86cbf064927e9056aa1504f48"
+    },
+    {
+      "path": "skills/research/literature-review/references/example_workflow.md",
+      "source": "personal/literature-review",
+      "sourcePath": "references/example_workflow.md",
+      "bytes": 3078,
+      "sha256": "86336c42f78ff282430a6cdd2282a99562cc9d5e46b62e70a33bd839f9ab726a"
+    },
+    {
+      "path": "skills/research/literature-review/references/search_and_citation.md",
+      "source": "personal/literature-review",
+      "sourcePath": "references/search_and_citation.md",
+      "bytes": 4685,
+      "sha256": "f33d671351989ee86066b9a21bdbf630a1f60001ada92fda4c942006d37b74fe"
+    },
+    {
+      "path": "skills/research/literature-review/scripts/generate_pdf.py",
+      "source": "personal/literature-review",
+      "sourcePath": "scripts/generate_pdf.py",
+      "bytes": 4990,
+      "sha256": "0ba1b16b196b64d4966e5f055a289f0c17e3579a84254abe47ff63be95b4f136"
+    },
+    {
+      "path": "skills/research/literature-review/scripts/generate_schematic_ai.py",
+      "source": "personal/literature-review",
+      "sourcePath": "scripts/generate_schematic_ai.py",
+      "bytes": 35684,
+      "sha256": "7316f2df92f442b8c60a5dd2bd8b504e17449d4be89352e5af24be2239700046"
+    },
+    {
+      "path": "skills/research/literature-review/scripts/generate_schematic.py",
+      "source": "personal/literature-review",
+      "sourcePath": "scripts/generate_schematic.py",
+      "bytes": 7782,
+      "sha256": "0c81ce099d5ab9aa3d3c486aa9bd3e81ee1117e18a54db14bb0a68de61eaa4bc"
+    },
+    {
+      "path": "skills/research/literature-review/scripts/search_databases.py",
+      "source": "personal/literature-review",
+      "sourcePath": "scripts/search_databases.py",
+      "bytes": 8769,
+      "sha256": "76f47fd18ca28df4985ffc6d30d5ad659e67c8058bb3de8f385c2443752f4eaf"
+    },
+    {
+      "path": "skills/research/literature-review/scripts/verify_citations.py",
+      "source": "personal/literature-review",
+      "sourcePath": "scripts/verify_citations.py",
+      "bytes": 9960,
+      "sha256": "4c8e8377718ddd47e9cd7cef706935b04910af5d13bfd920970dcf41d4ef3706"
+    },
+    {
+      "path": "skills/research/literature-review/SKILL.md",
+      "source": "personal/literature-review",
+      "sourcePath": "SKILL.md",
+      "bytes": 12869,
+      "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8"
+    },
+    {
+      "path": "skills/research/peer-review/assets/citation_references_template.csv",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/citation_references_template.csv",
+      "bytes": 196,
+      "sha256": "e00b259742a0716661d8adba1e81fc7ca722cea32c3cfe5a5e29509844ed742b"
+    },
+    {
+      "path": "skills/research/peer-review/assets/claim_evidence_matrix_template.csv",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/claim_evidence_matrix_template.csv",
+      "bytes": 745,
+      "sha256": "06e1215c998a978bdbbe30008040536902abe138e0f790b243ecaee1f21b7da7"
+    },
+    {
+      "path": "skills/research/peer-review/assets/reporting_checklist_template.csv",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/reporting_checklist_template.csv",
+      "bytes": 968,
+      "sha256": "02709793bc1702fadc760e7089398eb28351b22885a08cbea6c85f135e931ee1"
+    },
+    {
+      "path": "skills/research/peer-review/assets/reporting_guidelines.json",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/reporting_guidelines.json",
+      "bytes": 14452,
+      "sha256": "cf95b9a4e1f54016c800e8b3ff02191e7bc60593e30c043231d47d91259250ac"
+    },
+    {
+      "path": "skills/research/peer-review/assets/review_intake_template.json",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/review_intake_template.json",
+      "bytes": 1290,
+      "sha256": "14d7e00cdc710b8235c80faa71f4c5712c1db1a0a2d734fd4fa9807bbc960438"
+    },
+    {
+      "path": "skills/research/peer-review/assets/review_scaffold_template.md",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/review_scaffold_template.md",
+      "bytes": 3025,
+      "sha256": "4e320c9a6238ac7ea2494a4c486e93d1eaf2c5239aab80fcd8eea70a6e359102"
+    },
+    {
+      "path": "skills/research/peer-review/assets/source_ledger.csv",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/source_ledger.csv",
+      "bytes": 13407,
+      "sha256": "9226c94f1066b8c8f9a2a65d6aea08a3471ec36e19f835908573690282a8e737"
+    },
+    {
+      "path": "skills/research/peer-review/assets/statistical_reproducibility_template.json",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/statistical_reproducibility_template.json",
+      "bytes": 7281,
+      "sha256": "071bfc0b1e1edb9d09c539b5c6e291e43e8d719cbe50cfdeac1044fe8f0b69a3"
+    },
+    {
+      "path": "skills/research/peer-review/assets/study_profile_template.json",
+      "source": "personal/peer-review",
+      "sourcePath": "assets/study_profile_template.json",
+      "bytes": 197,
+      "sha256": "bc0c19b9ad478c78c4b5111bcd913faca8046e0833815b1bd579a046f737df40"
+    },
+    {
+      "path": "skills/research/peer-review/LICENSE",
+      "source": "personal/peer-review",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/peer-review/references/common_issues.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/common_issues.md",
+      "bytes": 13999,
+      "sha256": "6a0979d6d64e07f769db8ee9ab82ad3190aebaca4294838f338f5c4b51b596f6"
+    },
+    {
+      "path": "skills/research/peer-review/references/ethical_review_practice.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/ethical_review_practice.md",
+      "bytes": 12209,
+      "sha256": "d61f27a471f9b42160ae303cb13df2b034085e037b5647cbc0bbf2de8435b1d7"
+    },
+    {
+      "path": "skills/research/peer-review/references/reporting_standards.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/reporting_standards.md",
+      "bytes": 15438,
+      "sha256": "19ececda52568269987be1dff81900471433353dee8bb8a28a06f3691cb051c2"
+    },
+    {
+      "path": "skills/research/peer-review/references/security_validation.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/security_validation.md",
+      "bytes": 4166,
+      "sha256": "3d24c7aa7d7b1d1a7df410307d95993b63dff79bf01c400a1c154df19fcf737d"
+    },
+    {
+      "path": "skills/research/peer-review/references/statistical_reproducibility.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/statistical_reproducibility.md",
+      "bytes": 11755,
+      "sha256": "aab5c13d19525fc4626a4153a90ba63231324d609e16bbf569d874c974731bd6"
+    },
+    {
+      "path": "skills/research/peer-review/references/tool_reference.md",
+      "source": "personal/peer-review",
+      "sourcePath": "references/tool_reference.md",
+      "bytes": 9670,
+      "sha256": "d765fa7a03712049174b2c288718a602c623fd2233b6fa451bbd6854eb0c46c1"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/_common.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/_common.py",
+      "bytes": 13896,
+      "sha256": "78e751bd8024d4df69a6a7ab82497424d58da06d751f4cb97ba4fc75eb9044db"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/audit_citations.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/audit_citations.py",
+      "bytes": 7097,
+      "sha256": "9521d624dce092b93f36e3c4c7dd9cab151b24d2e623d0b299adbef239100e47"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/audit_statistics_reproducibility.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/audit_statistics_reproducibility.py",
+      "bytes": 10455,
+      "sha256": "8daf60d78a2758665b5c676d1d68e52c57c5c1988249fdbbaba62d31a49c495b"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/generate_review_scaffold.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/generate_review_scaffold.py",
+      "bytes": 2634,
+      "sha256": "3c2d6dc36e8e5fdd0313422d30da8c31a7ca808618818db376e348fe8d38fd2c"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/lint_review.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/lint_review.py",
+      "bytes": 9085,
+      "sha256": "623878c26ede3d74f2ddf0e0a15acbade40d10009c66ab334550b814b2361e75"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/select_reporting_guidelines.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/select_reporting_guidelines.py",
+      "bytes": 13594,
+      "sha256": "9ccbbdeca6df01f2f4e1c86b98db0e9ab0a43685c6726e1abfdb9bbaa2b92ae3"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/validate_claim_evidence.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/validate_claim_evidence.py",
+      "bytes": 7083,
+      "sha256": "93490b289f288ed686a8eb300bf40693e7caf148b5022b180077f0db22acbe2b"
+    },
+    {
+      "path": "skills/research/peer-review/scripts/validate_review_intake.py",
+      "source": "personal/peer-review",
+      "sourcePath": "scripts/validate_review_intake.py",
+      "bytes": 14486,
+      "sha256": "0ad9038d96a7867fa8268b70aff4f69ec1e2472b6399bbc04feb5c6fd842d5fa"
+    },
+    {
+      "path": "skills/research/peer-review/SKILL.md",
+      "source": "personal/peer-review",
+      "sourcePath": "SKILL.md",
+      "bytes": 13853,
+      "sha256": "a042ccdc76d3399431b9a6c4cd4f98968eab964b1c14baeea4d9e73de82c7d19"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/LICENSE",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/references/brainstorming_methods.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "references/brainstorming_methods.md",
+      "bytes": 12505,
+      "sha256": "2c3749f38c4a9ba0f310b04679b870cbf603d923aa30b82dd92720a7d2977632"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/references/facilitation_workflows.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "references/facilitation_workflows.md",
+      "bytes": 10016,
+      "sha256": "bfb2acc43472f4649b10f2c3db02180fa9c86636f375f82d8bc36b28075a5ccc"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/references/idea_evaluation.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "references/idea_evaluation.md",
+      "bytes": 12165,
+      "sha256": "5a5fcb319cdcc151a9acd17e0e501d270e55f7a9fb6a829c87c43af5b5705d14"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/references/responsible_ai.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "references/responsible_ai.md",
+      "bytes": 10584,
+      "sha256": "d5b61b2555b72914d1e2cfb6e84496ce80fc2d24a3001c9eefa04cca336b9830"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/references/sources.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "references/sources.md",
+      "bytes": 17660,
+      "sha256": "ab4ab107ea4f94b21ce85aec6e63d3701e56a546c4840ccfd8dab5f2cdd52210"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/scripts/_common.py",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "scripts/_common.py",
+      "bytes": 9933,
+      "sha256": "271bc1a013d83dc1bab41dc3fd3d70bae3d6f7549db70c678debfc50251efe19"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/scripts/evaluate_matrix.py",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "scripts/evaluate_matrix.py",
+      "bytes": 20137,
+      "sha256": "ed38f33a7b35045217fe40b6b57ebb370c584891392899b74f4e4530e72f2215"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/scripts/session_scaffold.py",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "scripts/session_scaffold.py",
+      "bytes": 7930,
+      "sha256": "0af7b297a8f92f1c7456b7e14c717a017315b4a71b603ca5402434dee98db5ba"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/scripts/validate_register.py",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "scripts/validate_register.py",
+      "bytes": 20872,
+      "sha256": "765e57854efe9e28b4965d23b073eb67ffdc8cc0c7ac0b47d9240e4cc8ea1bd5"
+    },
+    {
+      "path": "skills/research/scientific-brainstorming/SKILL.md",
+      "source": "personal/scientific-brainstorming",
+      "sourcePath": "SKILL.md",
+      "bytes": 14658,
+      "sha256": "06f73b71556356a7f488c369b9445d7943543a3f14d159b2168fd3f621d6f8a9"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/LICENSE",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/common_biases.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/common_biases.md",
+      "bytes": 12368,
+      "sha256": "641e8e8e6dfadac1643ea8691b7d3e4e58cf013f134cd42c71301878096a5a39"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/core_capabilities.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/core_capabilities.md",
+      "bytes": 16975,
+      "sha256": "0f337b96aa2d7453433a17824368fbd0638b9469d4f90a5fd23f4167c9dee180"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/evidence_hierarchy.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/evidence_hierarchy.md",
+      "bytes": 17435,
+      "sha256": "534fbe991ecfb2d162f755004dc528118ce74a78862917c2911595a522d76e6c"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/experimental_design.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/experimental_design.md",
+      "bytes": 18227,
+      "sha256": "eca7e42025393984c07676f3d4bc354d217e5604dc2209c76215d31953a7c74c"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/logical_fallacies.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/logical_fallacies.md",
+      "bytes": 18659,
+      "sha256": "becfc5bfac7b831dca67cc442cd0fcb42d8eea527a6fc2921c1b704e592ff593"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/review_sources.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/review_sources.md",
+      "bytes": 7557,
+      "sha256": "71e75106f36f3e69b28959ad1fec503ccdb21b7f5361ab230173e4812accbf62"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/scientific_method.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/scientific_method.md",
+      "bytes": 7641,
+      "sha256": "5aa925b97c7a916f819dafc8b42a9c24e4bd3eb2836594e724f1e7f9ae75ea0f"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/references/statistical_pitfalls.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "references/statistical_pitfalls.md",
+      "bytes": 21151,
+      "sha256": "0c43204a0a81110cfeb7c982fa4caa89f274bdcebf096e09e5adfccf31241cb9"
+    },
+    {
+      "path": "skills/research/scientific-critical-thinking/SKILL.md",
+      "source": "personal/scientific-critical-thinking",
+      "sourcePath": "SKILL.md",
+      "bytes": 13146,
+      "sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/authorship_template.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/authorship_template.json",
+      "bytes": 1239,
+      "sha256": "04a590ac47ed61dcc7cd88a26d51243cf178fe6ada99d4000ca225e1b5f6f20a"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/claim_evidence_template.csv",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/claim_evidence_template.csv",
+      "bytes": 218,
+      "sha256": "cfb7a9f44cd1e5ef47ccdb3e32ac0a25b72d30e51343faace9bf07c00e3a0659"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/consistency_manifest_template.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/consistency_manifest_template.json",
+      "bytes": 891,
+      "sha256": "2ea6f468ab6fab45c4db3616fbaddcc2ae706b3a26d6745b4cf74ddb53266872"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/manuscript_manifest_template.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/manuscript_manifest_template.json",
+      "bytes": 1012,
+      "sha256": "914052ff25b44072a07dce2ae8171524b717894ad7d2103054356115b9dd6c22"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/manuscript_scaffold.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/manuscript_scaffold.md",
+      "bytes": 1979,
+      "sha256": "55305ba311ff4e2459a31a99b3f1b9da44d79499332399a9216b5f92cb412ab2"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/REPORT_FORMATTING_GUIDE.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/REPORT_FORMATTING_GUIDE.md",
+      "bytes": 2713,
+      "sha256": "2bb69499426ed6727c1701bae752c2e902151cbf69963f8bcf25b9e54cc20724"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/reporting_coverage_template.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/reporting_coverage_template.json",
+      "bytes": 189,
+      "sha256": "886ca599622c1dfaedde7649ec47e973b4fbe6081cac6a6afaf24ace899d46a9"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/reporting_guidelines.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/reporting_guidelines.json",
+      "bytes": 16009,
+      "sha256": "215f8c55bd40bda0569f2e81556030ff575319e25276b1e1ae70e2cc7475ddcd"
+    },
+    {
+      "path": "skills/research/scientific-writing/assets/source_manifest_template.json",
+      "source": "personal/scientific-writing",
+      "sourcePath": "assets/source_manifest_template.json",
+      "bytes": 599,
+      "sha256": "fc6f65a8571b717691ac717f325825a608190f271e8b79650b711cc95f5b0a36"
+    },
+    {
+      "path": "skills/research/scientific-writing/LICENSE",
+      "source": "personal/scientific-writing",
+      "sourcePath": "LICENSE (上游)",
+      "bytes": 1069,
+      "sha256": "0207337e5ae2b28c15c647054fafaddafb159be533f9723825d7a5aa2610f21d"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/authorship_ai_confidentiality.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/authorship_ai_confidentiality.md",
+      "bytes": 4919,
+      "sha256": "0200e3ad8eafaedec26bce2b9895cda81c6c9325790507509134373a0ca41fe2"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/citation_styles.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/citation_styles.md",
+      "bytes": 3945,
+      "sha256": "338c08d8fba6fbf7437aad4dd99db5bccf3f597fa6650c562fae0c7ca422e572"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/cli_reference.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/cli_reference.md",
+      "bytes": 4101,
+      "sha256": "05b15a587277e37dbc6161532dce58c8ccf647e22f21861ebcbac22954453e75"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/evidence_workflow.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/evidence_workflow.md",
+      "bytes": 5033,
+      "sha256": "346c867d71e8cf1db6e3684a64714925a3966fcaeb1db853d7ddb07c6a6f607b"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/figures_tables.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/figures_tables.md",
+      "bytes": 3915,
+      "sha256": "212d10f3e7a01325d2518c4aab54a4fc04a67e4aa94e959cead199c425a0f4d6"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/imrad_structure.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/imrad_structure.md",
+      "bytes": 4512,
+      "sha256": "8a1201f8e58a045736a5bc65a47f239c894be6946716e969c0b77aa90a7e8e39"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/journal_policies.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/journal_policies.md",
+      "bytes": 3010,
+      "sha256": "aefbd73c5a8a23be076b210a910f026ece748a73b4593cb99e885879bd61d2c2"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/professional_report_formatting.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/professional_report_formatting.md",
+      "bytes": 3230,
+      "sha256": "c269fd256bda6a9389bfd5ffefa8eff8876b96d92f8391e8a01fa80910bb35d3"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/reporting_guidelines.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/reporting_guidelines.md",
+      "bytes": 4785,
+      "sha256": "4a74d4613742bb26fe3d74596998b9e75ea8a2694a012222b6d9636e121a1f0d"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/research_integrity_open_science.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/research_integrity_open_science.md",
+      "bytes": 4149,
+      "sha256": "f8f91010537acf4b78616d7410d23b85030f94d66e9d36db03d6e632ffb56100"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/source_ledger.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/source_ledger.md",
+      "bytes": 11473,
+      "sha256": "1692a3bea432dfde6eb1e7ca7054d0dd8652b1bef6b97322ea3c30f0ff68d5b3"
+    },
+    {
+      "path": "skills/research/scientific-writing/references/writing_principles.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "references/writing_principles.md",
+      "bytes": 3904,
+      "sha256": "58d4b32f63446c0b082f163314fdcf0d41a50568ad392d34ba992e24fadae764"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/_common.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/_common.py",
+      "bytes": 7977,
+      "sha256": "8cc192d82d219d1ec9720f8a8ab0c440fb35f2562fdeaeb7432a38d18e5e7b42"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/audit_claims.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/audit_claims.py",
+      "bytes": 10039,
+      "sha256": "6074f51663e6863cf28168824a3f440b5acce9734c3c3f72590ba89c88a23c06"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/check_consistency.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/check_consistency.py",
+      "bytes": 14209,
+      "sha256": "5bd1f0dcbcccdac31e422b5a7b220d1ab1272a7eed906a62c0a5f2518e495d87"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/check_references.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/check_references.py",
+      "bytes": 7075,
+      "sha256": "a262d6e935e69ec1c1f25a36b8a12b6905b3f3dee0a11d94557d3f69857c5f07"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/lint_manuscript.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/lint_manuscript.py",
+      "bytes": 5881,
+      "sha256": "08ff45315c4dadd1c91104e3639b6bec7a6086c000830dc9d0b2b965895b3398"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/scaffold_manuscript.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/scaffold_manuscript.py",
+      "bytes": 4328,
+      "sha256": "69e9a82c7d0608646872c0f4ad08b538f0c67175b48601d9d52ea527334ce4ae"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/select_reporting_guidelines.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/select_reporting_guidelines.py",
+      "bytes": 7580,
+      "sha256": "d130036ab1df6486cb54431a168207af03a52c626459ba7471041b0ee5aab567"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/validate_authorship.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/validate_authorship.py",
+      "bytes": 11518,
+      "sha256": "31572a61ff61fe58f0b3f4c5b0e0e44bd9de5b865772f563dd5413876c186788"
+    },
+    {
+      "path": "skills/research/scientific-writing/scripts/validate_manifest.py",
+      "source": "personal/scientific-writing",
+      "sourcePath": "scripts/validate_manifest.py",
+      "bytes": 14393,
+      "sha256": "6f87919db5aa5fb5ba929b6566c892a0d6881a9e46d8a9646186c6cac01e13d2"
+    },
+    {
+      "path": "skills/research/scientific-writing/SKILL.md",
+      "source": "personal/scientific-writing",
+      "sourcePath": "SKILL.md",
+      "bytes": 14897,
+      "sha256": "511a2096bebecd8cf0f8212b9d262d37154ae1ba566eb385d93ac968682edbd1"
+    },
+    {
+      "path": "skills/system/imagegen/agents/openai.yaml",
+      "source": "system/imagegen",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 281,
+      "sha256": "1797be4076717806df54aa9331c07ac8eebe32c69f32132d5858712b05406146"
+    },
+    {
+      "path": "skills/system/imagegen/assets/imagegen-small.svg",
+      "source": "system/imagegen",
+      "sourcePath": "assets/imagegen-small.svg",
+      "bytes": 2894,
+      "sha256": "087c1632a3b8a2ed4d6218952e7ba7ae2221a979f84233667ed2c587998784da"
+    },
+    {
+      "path": "skills/system/imagegen/assets/imagegen.png",
+      "source": "system/imagegen",
+      "sourcePath": "assets/imagegen.png",
+      "bytes": 1711,
+      "sha256": "95952f644064eb9e890f98d8db07216347186526e4c41ad66d3420629eb86e20"
+    },
+    {
+      "path": "skills/system/imagegen/LICENSE.txt",
+      "source": "system/imagegen",
+      "sourcePath": "LICENSE.txt",
+      "bytes": 10977,
+      "sha256": "44e03f7e263eb3ad256440c1eeab5e49168baff5a78ecef9a5447261cf3a91bc"
+    },
+    {
+      "path": "skills/system/imagegen/references/cli.md",
+      "source": "system/imagegen",
+      "sourcePath": "references/cli.md",
+      "bytes": 9897,
+      "sha256": "29dc8c1e3e5d9a20aee587fedb46a464552b6ec118d93bbd90c8d86e30502c8c"
+    },
+    {
+      "path": "skills/system/imagegen/references/codex-network.md",
+      "source": "system/imagegen",
+      "sourcePath": "references/codex-network.md",
+      "bytes": 1812,
+      "sha256": "cba3b4d24d30f38adf8021b6e9b49ec5261a9e45e7df31047ec451c916c99b0a"
+    },
+    {
+      "path": "skills/system/imagegen/references/image-api.md",
+      "source": "system/imagegen",
+      "sourcePath": "references/image-api.md",
+      "bytes": 6162,
+      "sha256": "695909437b792aff171477dba127476a11235c220beb06533cce7c1495a042c8"
+    },
+    {
+      "path": "skills/system/imagegen/references/prompting.md",
+      "source": "system/imagegen",
+      "sourcePath": "references/prompting.md",
+      "bytes": 8394,
+      "sha256": "d957a45cb24fe2cf1a85858674fc533f15a5f4621355f559a13a93168999c2dd"
+    },
+    {
+      "path": "skills/system/imagegen/references/sample-prompts.md",
+      "source": "system/imagegen",
+      "sourcePath": "references/sample-prompts.md",
+      "bytes": 18039,
+      "sha256": "76cc8a2988efb6e844a99ff9908b2b11cc07467510fc909002abcc0ee3f0701b"
+    },
+    {
+      "path": "skills/system/imagegen/scripts/image_gen.py",
+      "source": "system/imagegen",
+      "sourcePath": "scripts/image_gen.py",
+      "bytes": 35697,
+      "sha256": "3666b807de3f0a1d0a4a767b886d612c0b8f71025c500bba6693d1c6995a0873"
+    },
+    {
+      "path": "skills/system/imagegen/scripts/remove_chroma_key.py",
+      "source": "system/imagegen",
+      "sourcePath": "scripts/remove_chroma_key.py",
+      "bytes": 14354,
+      "sha256": "fa2989807052b857bed08f7fee0caa2502b54c46afc0a6f28cd706c25f636630"
+    },
+    {
+      "path": "skills/system/imagegen/SKILL.md",
+      "source": "system/imagegen",
+      "sourcePath": "SKILL.md",
+      "bytes": 19516,
+      "sha256": "706d4d96e1d5c9e6023fe3ccabba1bb34b364024d344fd25b8515ec7d28fe3c4"
+    },
+    {
+      "path": "skills/system/openai-docs/agents/openai.yaml",
+      "source": "system/openai-docs",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 367,
+      "sha256": "a4e37375d0f096a27867dbb39a2ce917c96035b37692afe8206c3d3335077d97"
+    },
+    {
+      "path": "skills/system/openai-docs/assets/openai-small.svg",
+      "source": "system/openai-docs",
+      "sourcePath": "assets/openai-small.svg",
+      "bytes": 1094,
+      "sha256": "85ef0a2cde497872edec1525f1d538ccc42b33ff47acdbb88499a1631a4bdb21"
+    },
+    {
+      "path": "skills/system/openai-docs/assets/openai.png",
+      "source": "system/openai-docs",
+      "sourcePath": "assets/openai.png",
+      "bytes": 1429,
+      "sha256": "156cc84d7332bfe95b310350bd470b690d22aa33d65340cc6c2e06022946194c"
+    },
+    {
+      "path": "skills/system/openai-docs/LICENSE.txt",
+      "source": "system/openai-docs",
+      "sourcePath": "LICENSE.txt",
+      "bytes": 10977,
+      "sha256": "44e03f7e263eb3ad256440c1eeab5e49168baff5a78ecef9a5447261cf3a91bc"
+    },
+    {
+      "path": "skills/system/openai-docs/references/codex-self-knowledge.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/codex-self-knowledge.md",
+      "bytes": 7488,
+      "sha256": "f945bf2a7cea6892d7a11ac38fb18b744fefd6d273654a8410c4c79e9f647fbe"
+    },
+    {
+      "path": "skills/system/openai-docs/references/latest-model.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/latest-model.md",
+      "bytes": 1596,
+      "sha256": "2ba1596479f54c6b9204db69eed7197a6ad8663038914a73078d5691ee56b0c6"
+    },
+    {
+      "path": "skills/system/openai-docs/references/mcp-diagnostics.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/mcp-diagnostics.md",
+      "bytes": 2345,
+      "sha256": "e9df2b2f8faa28930db4a2937cdb3665b4548ac958e80a8601a5dd0da1e6fad0"
+    },
+    {
+      "path": "skills/system/openai-docs/references/model-migration.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/model-migration.md",
+      "bytes": 6291,
+      "sha256": "5499ebded1d7bd0a5cdbf9d7cb426cc539014b476c1c72803bd9b81e6dcce12a"
+    },
+    {
+      "path": "skills/system/openai-docs/references/model-selection.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/model-selection.md",
+      "bytes": 1356,
+      "sha256": "ce020100a28004500c927abcd57cff154c5c360eb72d918ef7d72492e2484cce"
+    },
+    {
+      "path": "skills/system/openai-docs/references/official-docs.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/official-docs.md",
+      "bytes": 3362,
+      "sha256": "b2301d72b8092be5f5727d8d1cbc75740887d836f4f13b469f40c1db16b39fe3"
+    },
+    {
+      "path": "skills/system/openai-docs/references/prompting-guide.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/prompting-guide.md",
+      "bytes": 10243,
+      "sha256": "69517cde6c3bac945100a9da946d65c9effdd145d7600dead41f8adc1c1a7e38"
+    },
+    {
+      "path": "skills/system/openai-docs/references/upgrade-guide.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/upgrade-guide.md",
+      "bytes": 1858,
+      "sha256": "8e8efc61597e1db278b0a56519c1bba9166f32f3d5f4fe6569617b395cf8893b"
+    },
+    {
+      "path": "skills/system/openai-docs/references/upgrading-to-gpt-6-astra.md",
+      "source": "system/openai-docs",
+      "sourcePath": "references/upgrading-to-gpt-6-astra.md",
+      "bytes": 19912,
+      "sha256": "789fcaf0999f56cebf801d0f6e6bdfe347dcfb5eff3d9a40ff815c15336f8699"
+    },
+    {
+      "path": "skills/system/openai-docs/scripts/fetch-codex-manual.mjs",
+      "source": "system/openai-docs",
+      "sourcePath": "scripts/fetch-codex-manual.mjs",
+      "bytes": 16248,
+      "sha256": "6172bd2caa95593b735c3e60c0bd5d7ae49ca0a345440f2d2a36e0dfc556801a"
+    },
+    {
+      "path": "skills/system/openai-docs/scripts/resolve-latest-model-info",
+      "source": "system/openai-docs",
+      "sourcePath": "scripts/resolve-latest-model-info",
+      "bytes": 1077,
+      "sha256": "8f5006efa15c034ede29821b627d7b86c43f7dfaab422d335f45b9be8d04e2d5"
+    },
+    {
+      "path": "skills/system/openai-docs/scripts/resolve-latest-model-info.cjs",
+      "source": "system/openai-docs",
+      "sourcePath": "scripts/resolve-latest-model-info.cjs",
+      "bytes": 4079,
+      "sha256": "2eee6052aa77c9e98d7ea8a59caca73c3158eded7ee707308ec563211c30692f"
+    },
+    {
+      "path": "skills/system/openai-docs/SKILL.md",
+      "source": "system/openai-docs",
+      "sourcePath": "SKILL.md",
+      "bytes": 3086,
+      "sha256": "d80a1ef9a4e38c0ec62f6294ef5be57670905413508a6f20b860e136d1ccbb82"
+    },
+    {
+      "path": "skills/system/skill-creator/agents/openai.yaml",
+      "source": "system/skill-creator",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 188,
+      "sha256": "b750627cdd588fdbb5b46e854d3384d1a504fad3b8ed73ca5d7ead3804df78b6"
+    },
+    {
+      "path": "skills/system/skill-creator/assets/skill-creator-small.svg",
+      "source": "system/skill-creator",
+      "sourcePath": "assets/skill-creator-small.svg",
+      "bytes": 1322,
+      "sha256": "edb19a0c59f9a1b5253b9af6d2f9f03cac27b2fe6a0275ebccbbdbff07891a1a"
+    },
+    {
+      "path": "skills/system/skill-creator/assets/skill-creator.png",
+      "source": "system/skill-creator",
+      "sourcePath": "assets/skill-creator.png",
+      "bytes": 1563,
+      "sha256": "a4024b0306ddb05847e1012879d37aaf1e658205199da596f5145ed7a88d9162"
+    },
+    {
+      "path": "skills/system/skill-creator/license.txt",
+      "source": "system/skill-creator",
+      "sourcePath": "license.txt",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "skills/system/skill-creator/references/openai_yaml.md",
+      "source": "system/skill-creator",
+      "sourcePath": "references/openai_yaml.md",
+      "bytes": 2405,
+      "sha256": "7039d465b05342cbacf861f08d20192ab1eeee112bc5d8ff0fb66234756887a9"
+    },
+    {
+      "path": "skills/system/skill-creator/scripts/generate_openai_yaml.py",
+      "source": "system/skill-creator",
+      "sourcePath": "scripts/generate_openai_yaml.py",
+      "bytes": 6934,
+      "sha256": "f013d0878b00c98bed4fa4e3a77923e25a351e2bf8bb610553cc439c3e68a12a"
+    },
+    {
+      "path": "skills/system/skill-creator/scripts/init_skill.py",
+      "source": "system/skill-creator",
+      "sourcePath": "scripts/init_skill.py",
+      "bytes": 10622,
+      "sha256": "74dfa9361a93bee6932d6cbb332ed19ac26a27ba3800e69fb07ba7512c1025f9"
+    },
+    {
+      "path": "skills/system/skill-creator/scripts/quick_validate.py",
+      "source": "system/skill-creator",
+      "sourcePath": "scripts/quick_validate.py",
+      "bytes": 4392,
+      "sha256": "d5f7765b4453b98cee2f32e40f1019a55c5208547d73408ed97adb6c034cc608"
+    },
+    {
+      "path": "skills/system/skill-creator/SKILL.md",
+      "source": "system/skill-creator",
+      "sourcePath": "SKILL.md",
+      "bytes": 15540,
+      "sha256": "cccd291077ec57c6f50ca6529f0f3fb93212da09473effb2fcec808e81b21288"
+    },
+    {
+      "path": "skills/system/skill-installer/agents/openai.yaml",
+      "source": "system/skill-installer",
+      "sourcePath": "agents/openai.yaml",
+      "bytes": 226,
+      "sha256": "bd64b4d6893138706b3e3540f266ab809ccdcd08375652ae9f9d1e029fe50d02"
+    },
+    {
+      "path": "skills/system/skill-installer/assets/skill-installer-small.svg",
+      "source": "system/skill-installer",
+      "sourcePath": "assets/skill-installer-small.svg",
+      "bytes": 926,
+      "sha256": "099e5a4b5e5f0f918a8de0d2059f0a86211da623dbb75f86f13dc9f7c08c778d"
+    },
+    {
+      "path": "skills/system/skill-installer/assets/skill-installer.png",
+      "source": "system/skill-installer",
+      "sourcePath": "assets/skill-installer.png",
+      "bytes": 1086,
+      "sha256": "d0a230b1a79b71b858b7c215a0fbb0768d6459c14ea4ef80c61592629bf0e605"
+    },
+    {
+      "path": "skills/system/skill-installer/LICENSE.txt",
+      "source": "system/skill-installer",
+      "sourcePath": "LICENSE.txt",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "skills/system/skill-installer/scripts/github_utils.py",
+      "source": "system/skill-installer",
+      "sourcePath": "scripts/github_utils.py",
+      "bytes": 680,
+      "sha256": "2f9702afb9f0da740181fa4a3214f663e460f80cd5cea2e7dcaab00ad269082e"
+    },
+    {
+      "path": "skills/system/skill-installer/scripts/install-skill-from-github.py",
+      "source": "system/skill-installer",
+      "sourcePath": "scripts/install-skill-from-github.py",
+      "bytes": 12272,
+      "sha256": "110cc7e4e395c2c9ba070d47db7d21be5164591c35015ae364fc9c9905b08de8"
+    },
+    {
+      "path": "skills/system/skill-installer/scripts/list-skills.py",
+      "source": "system/skill-installer",
+      "sourcePath": "scripts/list-skills.py",
+      "bytes": 3054,
+      "sha256": "2cd6eecbaf9be7c86e80a14d7042f95d6abb83b6baee5f17dd075fa7a71c83de"
+    },
+    {
+      "path": "skills/system/skill-installer/SKILL.md",
+      "source": "system/skill-installer",
+      "sourcePath": "SKILL.md",
+      "bytes": 3425,
+      "sha256": "2892d8b2fb11631132118f340aed80ae17e59d5a571fc2c4f4a4a7e73f139d52"
     }
   ],
   "omitted": [
