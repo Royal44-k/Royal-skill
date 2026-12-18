@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "draft0.1",
+  "id": "flp-protocol-practice",
+  "version": "1.0.1",
+  "title": "FLP 协议练习（非正式课件）",
+  "summary": "模板只演示传感触发及通信，不含AI或完整教学任务，不可直接上架。",
+  "language": "zh-CN",
+  "cover": "assets/cover.png",
+  "audience": [
+    "primary-5",
+    "primary-6",
+    "lower-secondary-entry"
+  ],
+  "topics": [
+    "机器视觉",
+    "分拣规则",
+    "顺序控制"
+  ],
+  "durationMinutes": 10,
+  "objectives": [
+    "教师验证启动、保存、重开和全屏接口，不作为学生AI学习课件。"
+  ],
+  "levels": [
+    {
+      "id": "basic",
+      "title": "基础任务待设计",
+      "objectives": [
+        "正式课件需替换此占位教学目标。"
+      ],
+      "tasks": [
+        "教师练习接口；正式课件需补齐学生任务。"
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "进阶任务待设计",
+      "objectives": [
+        "正式课件需替换此占位教学目标。"
+      ],
+      "tasks": [
+        "教师练习接口；正式课件需补齐学生任务。"
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "高阶任务待设计",
+      "objectives": [
+        "正式课件需替换此占位教学目标。"
+      ],
+      "tasks": [
+        "教师练习接口；正式课件需补齐学生任务。"
+      ]
+    }
+  ],
+  "entry": "web/index.html",
+  "protocol": "flp.course",
+  "supportedProtocolVersions": [
+    "0.1"
+  ],
+  "requiredCapabilities": [
+    "checkpoint",
+    "evidence"
+  ],
+  "optionalCapabilities": [],
+  "stateSchemaVersion": "1",
+  "offlineReady": true,
+  "resources": {
+    "teacherGuide": "resources/teacher.md",
+    "worksheet": "resources/worksheet.md",
+    "rubric": "resources/rubric.md",
+    "aiDisclosure": "resources/ai-disclosure.md"
+  },
+  "license": {
+    "name": "本项目开发模板使用说明",
+    "file": "licenses/NOTICE.txt"
+  },
+  "assetSources": [
+    {
+      "kind": "other",
+      "name": "项目自建协议模板",
+      "source": "2026-11-15本项目创建；单像素封面仅占位。",
+      "license": "见licenses/NOTICE.txt；正式课件需替换素材许可。",
+      "files": [
+        "assets/cover.png",
+        "licenses/NOTICE.txt",
+        "resources/ai-disclosure.md",
+        "resources/rubric.md",
+        "resources/teacher.md",
+        "resources/worksheet.md",
+        "web/app.js",
+        "web/bridge.js",
+        "web/index.html",
+        "web/style.css"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/cover.png",
+      "bytes": 68,
+      "sha256": "69ddad940d6ae1bf852c3a620f38bee585300cd50223b1f0889489ce70ee690b",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "licenses/NOTICE.txt",
+      "bytes": 364,
+      "sha256": "be45177cbe092b86c0e48e8dd6b98505e0f7a627d97afc890e2d8dbf475f4cfc",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "resources/ai-disclosure.md",
+      "bytes": 423,
+      "sha256": "7f4e6f28bde84649a82bc763383bab179a6a4f5a101565a7533668e56b360235",
+      "mediaType": "text/markdown"
+    },
+    {
+      "path": "resources/rubric.md",
+      "bytes": 306,
+      "sha256": "f8a04f5a55b419dc38f2a0d1700f6dbaf7776326ae4bc1531a9b0cd225cda0f5",
+      "mediaType": "text/markdown"
+    },
+    {
+      "path": "resources/teacher.md",
+      "bytes": 545,
+      "sha256": "65fcf930956a12d472d2c9cc5af02fef2479e00d075d4af2a99819cb24ddd196",
+      "mediaType": "text/markdown"
+    },
+    {
+      "path": "resources/worksheet.md",
+      "bytes": 354,
+      "sha256": "ed393d02d41f554160149c7ee8662e8cec853add304201b6031c7988c4e8a27f",
+      "mediaType": "text/markdown"
+    },
+    {
+      "path": "web/app.js",
+      "bytes": 2669,
+      "sha256": "d0c5d5c31056866e6389956e5eadd69f436282c144fac61eba22f883e556b485",
+      "mediaType": "text/javascript"
+    },
+    {
+      "path": "web/bridge.js",
+      "bytes": 5177,
+      "sha256": "0d373f7ffc8489bd4cfe6da9677718de2ebce596859923aa79821899a0984a96",
+      "mediaType": "text/javascript"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 969,
+      "sha256": "78b8ee1d0b7e1844bec61347b9b043bade9e5fb78a01cf31cdb919dc51f65602",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "web/style.css",
+      "bytes": 755,
+      "sha256": "26008c46f2bef706365dfd1d5b4e39088dacaf0e498aad6869f3614517a0a436",
+      "mediaType": "text/css"
+    }
+  ]
+}

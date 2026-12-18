@@ -1,0 +1,4 @@
+interface:
+  display_name: "高品质游戏制作"
+  short_description: "面向商业游戏的立项与产能评估、玩法调优、电影级实时视听、工程构建和发行验收"
+  default_prompt: "使用 $game-production 找出当前游戏最影响品质与交付的制作决定，结合玩法、实时视听、工程和商业约束完成本轮任务并验证结果。"

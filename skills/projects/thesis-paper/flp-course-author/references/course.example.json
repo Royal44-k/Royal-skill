@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "draft0.1",
+  "id": "parcel-sort-demo",
+  "version": "1.0.0",
+  "title": "快递分拣站（仅清单结构示例）",
+  "summary": "示范独立 Web 课件包应声明的字段。本文件不包含可运行课件；文件大小、素材与模型均为说明性虚构数据，SHA-256 全零，不能上传上架。",
+  "language": "zh-CN",
+  "cover": "assets/cover.webp",
+  "audience": ["primary-5", "primary-6", "lower-secondary-entry"],
+  "topics": ["机器视觉", "分拣规则", "顺序控制"],
+  "durationMinutes": 45,
+  "objectives": ["指出到件触发、视觉识别、规则选仓与执行分拣各自的作用。", "调整一处分拣条件，用原件和新件分别复测并解释结果。"],
+  "levels": [
+    {
+      "id": "basic", "title": "观察一件快递的旅程",
+      "objectives": ["区分传感触发、AI 标签和最终落点。"],
+      "tasks": ["先判断快递应进入哪个仓，再启动传送并观察到件事件。", "选择线索查看识别输出和实际落点，解释 AI 在哪个环节发挥作用。"]
+    },
+    {
+      "id": "intermediate", "title": "修改一处分拣条件",
+      "objectives": ["通过修改条件与复测区分识别错误和规则错误。"],
+      "tasks": ["修改一处识别阈值或选仓条件，保留修改前的解释。", "复测同一件快递，再使用另一件快递验证修改效果。"]
+    },
+    {
+      "id": "advanced", "title": "设计自己的分拣方案",
+      "objectives": ["用图形化指令组织独立方案，并说明方案的限制。"],
+      "tasks": ["自主设计常规分拣与不确定物件复核规则。", "选取测试件，观察运行后解释失败原因，修改并复测。"]
+    }
+  ],
+  "entry": "web/index.html",
+  "protocol": "flp.course",
+  "supportedProtocolVersions": ["0.1"],
+  "requiredCapabilities": ["checkpoint", "evidence", "wasm"],
+  "optionalCapabilities": [],
+  "stateSchemaVersion": "1",
+  "offlineReady": true,
+  "resources": {
+    "teacherGuide": "resources/teacher.md",
+    "worksheet": "resources/worksheet.md",
+    "rubric": "resources/rubric.md",
+    "aiDisclosure": "resources/ai-disclosure.md"
+  },
+  "license": {"name": "示例占位，发布前须填写实际授权", "file": "licenses/NOTICE.txt"},
+  "assetSources": [
+    {"kind": "code", "name": "课件页面与解释器示例", "source": "虚构示例文件，不对应已开发代码。", "license": "占位，须替换为真实作者与许可。", "files": ["web/index.html", "web/app.js", "web/style.css", "models/runtime.wasm"]},
+    {"kind": "model", "name": "包裹视觉分类模型示例", "source": "虚构模型，不代表已训练或已验证视觉分类。", "license": "占位，须填写真实模型来源、版本和授权。", "files": ["models/classifier.onnx"]},
+    {"kind": "image", "name": "封面与样本示例", "source": "虚构图片路径，不对应真实样本。", "license": "占位，须替换为实际素材授权。", "files": ["assets/cover.webp", "assets/samples/parcel-001.webp"]},
+    {"kind": "document", "name": "教学与来源材料示例", "source": "仅用于说明应提交的文件。", "license": "占位，须填写实际材料作者和许可。", "files": ["resources/teacher.md", "resources/worksheet.md", "resources/rubric.md", "resources/ai-disclosure.md", "licenses/NOTICE.txt"]}
+  ],
+  "assets": [
+    {"path": "web/index.html", "bytes": 1024, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/html"},
+    {"path": "web/app.js", "bytes": 2048, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/javascript"},
+    {"path": "web/style.css", "bytes": 512, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/css"},
+    {"path": "assets/cover.webp", "bytes": 4096, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "image/webp"},
+    {"path": "assets/samples/parcel-001.webp", "bytes": 2048, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "image/webp"},
+    {"path": "models/runtime.wasm", "bytes": 8192, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "application/wasm"},
+    {"path": "models/classifier.onnx", "bytes": 16384, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "application/octet-stream"},
+    {"path": "resources/teacher.md", "bytes": 1024, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/markdown"},
+    {"path": "resources/worksheet.md", "bytes": 1024, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/markdown"},
+    {"path": "resources/rubric.md", "bytes": 512, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/markdown"},
+    {"path": "resources/ai-disclosure.md", "bytes": 1024, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/markdown"},
+    {"path": "licenses/NOTICE.txt", "bytes": 512, "sha256": "0000000000000000000000000000000000000000000000000000000000000000", "mediaType": "text/plain"}
+  ]
+}

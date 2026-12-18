@@ -2,7 +2,9 @@
 
 [返回首页](../README.md) · [机器可读清单](skills.json) · [来源与版本](../SOURCES.md)
 
-共 **245 项**，含 **139 项完整文件**、**106 项获取索引**。
+共 **299 项**，含 **7 项系统技能**、**30 项个人目录技能**、**50 项项目技能**和 **212 项插件技能**。其中 **189 项**保存完整文件，**108 项**提供获取索引，**2 项**保存主体并附第三方资源来源。
+
+[查看论文、教师课件和其他项目技能](projects.md)。
 
 <a id="cooking"></a>
 
@@ -80,10 +82,11 @@
 
 <a id="engineering"></a>
 
-## 软件开发与工程实践（21）
+## 软件开发与工程实践（22）
 
 | 技能 | 用途 | 收录 | 本机状态 |
 | --- | --- | --- | --- |
+| [`grill-me`](../skills/engineering/grill-me/SKILL.md) | 用连续提问厘清方案、决策与依赖 | 完整文件 | 会话可用 |
 | [`springboot-fullstack-engineering`](../skills/engineering/springboot-fullstack-engineering/SKILL.md) | Spring Boot 全栈开发、测试与发布准备 | 完整文件 | 会话可用 |
 | [`superpowers:brainstorming`](../plugins/superpowers/skills/brainstorming/SKILL.md) | 澄清需求、比较方案与形成设计 | 完整文件 | 会话可用 |
 | [`superpowers:diagnosing-superpowers`](../plugins/superpowers/skills/diagnosing-superpowers/SKILL.md) | 诊断 Superpowers 工作流问题 | 完整文件 | 会话可用 |
@@ -168,10 +171,13 @@
 
 <a id="web"></a>
 
-## 网站、前端与云服务（64）
+## 网站、前端与云服务（67）
 
 | 技能 | 用途 | 收录 | 本机状态 |
 | --- | --- | --- | --- |
+| [`vercel:queues`](../plugins/vercel/skills/queues/SKILL.md) | 使用 Vercel Queues 和事件流 | 完整文件 | 会话可用 |
+| [`vercel:flags-sdk`](../plugins/vercel/skills/flags-sdk/SKILL.md) | 在 Next.js 或 SvelteKit 中配置功能标记 | 完整文件 | 会话可用 |
+| [`sites:sites`](plugins/sites.md#sites) | 创建、编辑、发布和托管网站 | 获取索引 | 会话可用 |
 | [`sites:sites-building`](../catalog/plugins/sites.md#sites-building) | 构建完整网站 | 获取索引 | 既有归档 |
 | [`sites:sites-hosting`](../catalog/plugins/sites.md#sites-hosting) | 发布和托管网站 | 获取索引 | 既有归档 |
 | [`sites:sites-preview-troubleshooting`](../catalog/plugins/sites.md#sites-preview-troubleshooting) | 诊断和恢复网站预览 | 获取索引 | 既有归档 |
@@ -333,9 +339,9 @@
 | [`skill-creator`](../skills/system/skill-creator/SKILL.md) | 编写和维护技能说明与配套资源 | 完整文件 | 会话可用 |
 | [`skill-installer`](../skills/system/skill-installer/SKILL.md) | 从技能目录或指定仓库安装技能 | 完整文件 | 会话可用 |
 
-## 兼容与统一入口
+## 关联技能
 
-- `grill-me` · grilling 的旧调用入口。关联 [`grilling`](../skills/engineering/grilling/SKILL.md)。
+- `grill-me` · 独立的方案提问技能。关联 [`grilling`](../skills/engineering/grilling/SKILL.md)。
 - `sites:sites` · 当前 Sites 统一入口，涵盖原构建、发布和预览三项能力。关联 [`sites:sites-building`](../catalog/plugins/sites.md#sites-building)、[`sites:sites-hosting`](../catalog/plugins/sites.md#sites-hosting)、[`sites:sites-preview-troubleshooting`](../catalog/plugins/sites.md#sites-preview-troubleshooting)。
 - `vercel:queues` · 当前 Vercel Queues 入口。关联 [`vercel:vercel-queues`](../plugins/vercel/skills/vercel-queues/SKILL.md)。
 - `vercel:flags-sdk` · 当前 Vercel 功能开关与 Flags SDK 入口。关联 [`vercel:vercel-flags`](../plugins/vercel/skills/vercel-flags/SKILL.md)。
